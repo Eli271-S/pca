@@ -1,0 +1,299 @@
+{
+  "software": [
+    {
+      "id": "imagej",
+      "name": "ImageJ / Fiji",
+      "category": "Image and Microscopy Analysis",
+      "vendor": "Open-source community (NIH ImageJ; Fiji distribution)",
+      "status": "Free, open source",
+      "status_detail": "Fiji is released under the GNU GPL and builds on the ImageJ2 core (BSD 2-Clause); the original ImageJ is free of copyright. Plugins carry their own licences (official Fiji page).",
+      "purpose": "General scientific image processing and measurement: scale calibration, contrast adjustment, thresholding, particle/pore measurements.",
+      "techniques": [
+        "sem",
+        "tem",
+        "optical",
+        "afm"
+      ],
+      "polymer_applications": "Measuring particle, fibre or pore dimensions in SEM/TEM/optical images; area-fraction estimates from segmented images (apparent, image-based values).",
+      "compatibility": "General-purpose image software, independent of any instrument. Proprietary microscope formats may need export to a common format (e.g. TIFF) or a suitable plugin; check your files before relying on it. It does not read instrument data such as spectra or thermograms.",
+      "website": "https://imagej.net/Fiji",
+      "download_url": "https://imagej.net/software/fiji/downloads",
+      "documentation": [
+        {
+          "title": "ImageJ docs: Analyze menu (Set Scale, Analyze Particles, Set Measurements)",
+          "url": "https://imagej.net/ij/docs/menus/analyze.html"
+        },
+        {
+          "title": "ImageJ User Guide (PDF, NIH)",
+          "url": "https://ImageJ.nih.gov/docs/user-guide-A4booklet.pdf"
+        }
+      ],
+      "tutorial_id": "imagej"
+    },
+    {
+      "id": "gwyddion",
+      "name": "Gwyddion",
+      "category": "Image and Microscopy Analysis",
+      "vendor": "Gwyddion developers (Czech Metrology Institute)",
+      "status": "Free, open source",
+      "status_detail": "Distributed as free software (GPL) according to the project and its publication.",
+      "purpose": "Visualization and analysis of scanning probe microscopy (SPM/AFM) data and other height-field images: levelling, filtering, statistics and roughness parameters, grain analysis.",
+      "techniques": [
+        "afm"
+      ],
+      "polymer_applications": "Levelling AFM scans of polymer films, roughness evaluation, grain/domain statistics, exporting height maps and profiles.",
+      "compatibility": "Reads many SPM and image formats (the official feature list mentions about 140), but support depends on the specific instrument and file version. Check the supported-formats list in the user guide before assuming your files will open.",
+      "website": "https://gwyddion.net",
+      "download_url": null,
+      "documentation": [
+        {
+          "title": "Gwyddion user guide",
+          "url": "https://gwyddion.net/documentation/user-guide-en/"
+        },
+        {
+          "title": "Gwyddion feature overview",
+          "url": "https://gwyddion.net/features.php"
+        },
+        {
+          "title": "Necas & Klapetek (2012), Gwyddion: an open-source software for SPM data analysis, Cent. Eur. J. Phys. 10, 181",
+          "url": "https://doi.org/10.2478/s11534-011-0096-2"
+        }
+      ],
+      "tutorial_id": "gwyddion"
+    },
+    {
+      "id": "digitalmicrograph",
+      "name": "DigitalMicrograph (Gatan Microscopy Suite)",
+      "category": "Image and Microscopy Analysis",
+      "vendor": "Gatan, an AMETEK company",
+      "status": "Instrument-dependent (manufacturer software; a free basic offline configuration is offered)",
+      "status_detail": "Gatan describes DigitalMicrograph as (S)TEM experiment-control and analysis software and offers a free-of-charge basic configuration for offline computers (a licence must be obtained). Full versions are tied to Gatan hardware and licences.",
+      "purpose": "Acquisition and analysis software for (scanning) transmission electron microscopy, including image viewing, measurements and Fourier-based analysis.",
+      "techniques": [
+        "tem"
+      ],
+      "polymer_applications": "Viewing and measuring TEM images of polymer nanocomposites, checking calibration and metadata, simple measurements.",
+      "compatibility": "Built around Gatan cameras/spectrometers and DigitalMicrograph files (e.g. .dm4). Data saved by other vendors' software may not open directly; verify before use.",
+      "website": "https://www.gatan.com/Products/TEM-Software/DigitalMicrograph-Software",
+      "download_url": "https://www.gatan.com/Software/Downloads/DigitalMicrograph_Free",
+      "documentation": [
+        {
+          "title": "Gatan software downloads",
+          "url": "https://www.gatan.com/Software/Downloads"
+        }
+      ],
+      "tutorial_id": "tem_software"
+    },
+    {
+      "id": "velox",
+      "name": "Thermo Scientific Velox",
+      "category": "Image and Microscopy Analysis",
+      "vendor": "Thermo Fisher Scientific",
+      "status": "Instrument-dependent (manufacturer software)",
+      "status_detail": "Velox is the workflow-based user interface for Thermo Scientific (S)TEM instruments (the vendor's catalogue lists Themis and Talos). Licensing and pricing are handled by the vendor.",
+      "purpose": "Acquisition and analysis of TEM/STEM images, diffraction and EDS data, with metadata handling and export to common file types.",
+      "techniques": [
+        "tem",
+        "eds"
+      ],
+      "polymer_applications": "Recording TEM/STEM images of polymer samples, reviewing metadata and scale calibration, EDS mapping where the instrument is equipped for it.",
+      "compatibility": "Designed for Thermo Fisher TEM instruments; it is not a general-purpose program for other manufacturers' data. No public download page; software comes with the instrument or through the vendor.",
+      "website": "https://www.thermofisher.com/de/en/home/electron-microscopy/products/software-em-3d-vis/velox-software.html",
+      "download_url": null,
+      "documentation": [
+        {
+          "title": "Velox product page (vendor)",
+          "url": "https://www.thermofisher.com/de/en/home/electron-microscopy/products/software-em-3d-vis/velox-software.html"
+        }
+      ],
+      "tutorial_id": "tem_software"
+    },
+    {
+      "id": "originpro",
+      "name": "OriginPro",
+      "category": "Spectroscopic and Data Analysis",
+      "vendor": "OriginLab Corporation",
+      "status": "Commercial",
+      "status_detail": "Proprietary software for Windows. OriginPro adds extended analysis tools (e.g. advanced peak fitting, surface fitting, statistics) to the standard Origin edition. Check OriginLab and your institution for licensing.",
+      "purpose": "Scientific graphing and data analysis: worksheets, curve fitting, peak analysis, signal processing and publication-quality figures.",
+      "techniques": [
+        "ftir",
+        "raman",
+        "uvvis",
+        "dsc",
+        "tga",
+        "dma",
+        "xrd",
+        "tensile",
+        "gpc",
+        "bet"
+      ],
+      "polymer_applications": "Plotting and analysing exported spectra, thermograms, diffractograms and stress-strain data; calibration curves; peak fitting of overlapping bands.",
+      "compatibility": "General data-analysis tool. It works on data you import (e.g. text/CSV or supported file types); it does not control instruments, and instrument-specific file formats may need exporting first.",
+      "website": "https://www.originlab.com",
+      "download_url": null,
+      "documentation": [
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        },
+        {
+          "title": "Origin data analysis guide",
+          "url": "https://docs.originlab.com/user-guide/data-analysis/"
+        }
+      ],
+      "tutorial_id": "origin"
+    },
+    {
+      "id": "spectragryph",
+      "name": "Spectragryph",
+      "category": "Spectroscopic and Data Analysis",
+      "vendor": "Dr. Friedrich Menges (software development)",
+      "status": "Free for non-commercial and academic use; commercial licence required for commercial use",
+      "status_detail": "According to the author's licence page, the standard version is freeware for non-commercial, private, academic and educational use on request (the non-commercial nature is re-verified every two years); commercial users must purchase a licence. Windows software.",
+      "purpose": "Vendor-independent processing, plotting and analysis of optical spectra (FTIR, Raman, UV-Vis, NIR, fluorescence) and related data such as XRD.",
+      "techniques": [
+        "ftir",
+        "raman",
+        "uvvis",
+        "xrd"
+      ],
+      "polymer_applications": "Opening and comparing spectra from different instruments, baseline correction, peak picking, spectral library searches, batch conversion.",
+      "compatibility": "Supports many spectrum file formats (the author states 89), but not every instrument file. Check the format list on the website for your instrument.",
+      "website": "https://effemm2.de/spectragryph/index.html",
+      "download_url": "https://www.effemm2.de/spectragryph/down2.html",
+      "documentation": [
+        {
+          "title": "Licence and citation information",
+          "url": "https://effemm2.de/spectragryph/license_copy.html"
+        }
+      ],
+      "tutorial_id": null
+    },
+    {
+      "id": "mestrenova",
+      "name": "MestReNova (Mnova)",
+      "category": "Spectroscopic and Data Analysis",
+      "vendor": "Mestrelab Research",
+      "status": "Commercial (free trial offered; many institutions hold campus licences)",
+      "status_detail": "The vendor offers a 45-day free trial. Licences are commercial; some universities provide campus licences to their members, so check with your institution.",
+      "purpose": "Processing, analysis and reporting of NMR data (and other analytical data via plug-ins).",
+      "techniques": [
+        "nmr"
+      ],
+      "polymer_applications": "Processing 1H/13C spectra of polymers: Fourier transform, phasing, baseline correction, referencing, integration, peak picking and figure export.",
+      "compatibility": "Reads NMR data from many spectrometers, but support depends on the data format and version. Confirm your files open in a trial before committing.",
+      "website": "https://mestrelab.com/software/mnova/nmr/",
+      "download_url": "https://mestrelab.com/download/mnova/",
+      "documentation": [
+        {
+          "title": "Mnova NMR product page",
+          "url": "https://mestrelab.com/software/mnova/nmr/"
+        },
+        {
+          "title": "Mestrelab downloads (software and manual)",
+          "url": "https://mestrelab.com/download/mnova/"
+        }
+      ],
+      "tutorial_id": "mnova"
+    },
+    {
+      "id": "topspin",
+      "name": "Bruker TopSpin",
+      "category": "Spectroscopic and Data Analysis",
+      "vendor": "Bruker",
+      "status": "Free for academic and government use (registration and licence request); commercial licences otherwise",
+      "status_detail": "Bruker states that TopSpin processing software is free for academia and government institutions. A Bruker account and a licence request are required; terms of validity may change, so follow Bruker's pages.",
+      "purpose": "NMR data acquisition (on Bruker spectrometers) and off-line processing and analysis.",
+      "techniques": [
+        "nmr"
+      ],
+      "polymer_applications": "Off-line processing of 1D/2D NMR data of polymers: Fourier transform, phase and baseline correction, referencing, integration.",
+      "compatibility": "Primarily for Bruker NMR data. Support for other vendors' formats should be checked in the manual before relying on it.",
+      "website": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/topspin.html",
+      "download_url": "https://www.bruker.com/service/support-upgrades/software-downloads/nmr.html",
+      "documentation": [
+        {
+          "title": "TopSpin FAQ (Bruker)",
+          "url": "https://www.bruker.com/pl/products-and-solutions/mr/nmr-software/topspin-faqs.html"
+        }
+      ],
+      "tutorial_id": "topspin"
+    },
+    {
+      "id": "proteus",
+      "name": "NETZSCH Proteus",
+      "category": "Thermal Analysis",
+      "vendor": "NETZSCH",
+      "status": "Instrument-dependent (manufacturer software, commercial)",
+      "status_detail": "NETZSCH states that Proteus is licensed to the computer of the corresponding instrument but can also be installed on additional analysis computers. Not every NETZSCH instrument supports every software function.",
+      "purpose": "Measurement control and evaluation software for NETZSCH thermal-analysis instruments (DSC, TGA, STA, DMA, TMA and others).",
+      "techniques": [
+        "dsc",
+        "tga",
+        "dma",
+        "tma"
+      ],
+      "polymer_applications": "Evaluating glass transitions, melting/crystallization, mass-loss steps and mechanical transitions; exporting plots and results.",
+      "compatibility": "Intended for NETZSCH instruments and their data files. It is not a general viewer for other manufacturers' thermal-analysis data. No public download page; obtain it through NETZSCH.",
+      "website": "https://analyzing-testing.netzsch.com/en/products/software/proteus",
+      "download_url": null,
+      "documentation": [
+        {
+          "title": "Proteus software page (NETZSCH)",
+          "url": "https://analyzing-testing.netzsch.com/en/products/software/proteus"
+        }
+      ],
+      "tutorial_id": "thermal"
+    },
+    {
+      "id": "trios",
+      "name": "TA Instruments TRIOS",
+      "category": "Thermal Analysis",
+      "vendor": "TA Instruments (Waters)",
+      "status": "Instrument-dependent (manufacturer software)",
+      "status_detail": "TRIOS is TA Instruments' software for instrument control, data collection and analysis. The vendor's downloads page offers TRIOS; licensing and supported instruments are defined by TA Instruments.",
+      "purpose": "Control and analysis software for TA Instruments thermal-analysis and rheology instruments, including Discovery DSC and TGA.",
+      "techniques": [
+        "dsc",
+        "tga",
+        "dma",
+        "rheology"
+      ],
+      "polymer_applications": "Analysing DSC/TGA data (transitions, mass loss), DMA and rheology results; exporting plots and reports.",
+      "compatibility": "Supports specific TA Instruments product lines (the vendor lists Discovery DSC/TGA, SDT 650, DMA 850 and rheometers); older instrument series use other TA software (e.g. Advantage/Universal Analysis). Not intended for other manufacturers' data.",
+      "website": "https://www.tainstruments.com/trios-software/",
+      "download_url": "https://www.tainstruments.com/support/software-downloads-support/downloads/",
+      "documentation": [
+        {
+          "title": "TRIOS software overview (TA Instruments)",
+          "url": "https://www.tainstruments.com/trios-software/"
+        }
+      ],
+      "tutorial_id": "thermal"
+    },
+    {
+      "id": "microactive",
+      "name": "Micromeritics MicroActive",
+      "category": "Surface Area and Porosity",
+      "vendor": "Micromeritics",
+      "status": "Instrument-dependent (manufacturer software)",
+      "status_detail": "Control and data-reduction software for Micromeritics gas-adsorption instruments; licensing is handled by Micromeritics.",
+      "purpose": "Interactive evaluation of gas-adsorption isotherms: BET and Langmuir surface area, t-plot, BJH, DFT-based pore-size analysis and report generation.",
+      "techniques": [
+        "bet"
+      ],
+      "polymer_applications": "Calculating specific surface area and pore-size information from nitrogen (or other gas) isotherms of porous polymers, membranes and polymer-derived materials.",
+      "compatibility": "Works with data from Micromeritics instruments (the vendor names ASAP, TriStar and Gemini series). It is not a generic reader for other manufacturers' isotherm files.",
+      "website": "https://www.micromeritics.com",
+      "download_url": null,
+      "documentation": [
+        {
+          "title": "MicroActive reporting software (Micromeritics)",
+          "url": "https://learn.micromeritics.com/?p=58737"
+        }
+      ],
+      "tutorial_id": "bet"
+    }
+  ]
+}

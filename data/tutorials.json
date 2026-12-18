@@ -1,0 +1,662 @@
+{
+  "tutorials": [
+    {
+      "id": "imagej",
+      "software_id": "imagej",
+      "title": "ImageJ / Fiji: measuring features in SEM images",
+      "level": "Beginner to Intermediate",
+      "basis": "Menu names below (Analyze, Image, Process) follow the ImageJ documentation and standard ImageJ guides; always confirm in your installed version.",
+      "intro": "Learn the basic ImageJ workflow for calibrating a microscopy image and measuring pores or particles. This is the usual path for SEM, TEM or optical images exported as image files.",
+      "warning": "Image-based porosity and size values depend on image quality, threshold selection, representative fields of view and correct calibration. Treat them as apparent, image-based estimates and not as a substitute for gas adsorption or intrusion measurements.",
+      "steps": [
+        {
+          "title": "Download and install Fiji",
+          "purpose": "Obtain a ready-to-use ImageJ distribution with common plugins.",
+          "detail": "Download Fiji from the official downloads page for your operating system. Fiji is distributed as a portable application: unpack it and start it, with no installer. The Fiji page recommends keeping the Fiji folder in your user space (for example under your user folder) instead of Program Files, so that it can update itself.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Open an image",
+          "purpose": "Load the SEM micrograph you want to analyse.",
+          "detail": "Use File > Open to load a TIFF or other common image. Work on a copy and keep the original untouched. If your instrument saved a proprietary format, export to TIFF first.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Get to know the interface",
+          "purpose": "Know where tools, status bar and results appear.",
+          "detail": "The main window holds the menu bar and tool icons (such as the line and selection tools). Each image opens in its own window, and measurements appear in a separate Results window.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Set the spatial scale",
+          "purpose": "Convert pixel measurements into real units (calibration).",
+          "detail": "Select the straight-line tool and draw a line exactly along the scale bar printed on the image. Choose Analyze > Set Scale. The distance in pixels is filled in from your line; enter the known distance and the unit of length that the scale bar states. Tick Global if the same scale should apply to all open images with identical settings. Draw a new line to check that the reported length is correct.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Adjust brightness and contrast",
+          "purpose": "Make features easier to see without changing the data used for measurement.",
+          "detail": "Use Image > Adjust > Brightness/Contrast for viewing. Be consistent between images you intend to compare, and note that display adjustments differ from processing steps that change pixel values.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Convert to 8-bit and threshold",
+          "purpose": "Separate features (e.g. pores) from the background.",
+          "detail": "Use Image > Type > 8-bit for a grayscale image, then Image > Adjust > Threshold. Move the limits until the features of interest are highlighted. Record the method and values you used, and apply the same settings to comparable images.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Create a binary image and separate touching objects",
+          "purpose": "Prepare a mask for counting and measuring.",
+          "detail": "Use Process > Binary > Make Binary to apply the threshold. If particles touch, Process > Binary > Watershed can split them; check the result visually because it can also over-split.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Choose what to measure",
+          "purpose": "Decide which parameters are recorded.",
+          "detail": "Open Analyze > Set Measurements and tick the quantities you need (for example area, shape descriptors and Feret diameter). Calibrated units are used if the scale was set.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Analyse particles or pores",
+          "purpose": "Count and measure objects in the binary image.",
+          "detail": "Use Analyze > Analyze Particles. Set a size range to ignore noise, tick options such as Display results and Exclude on edges, and show outlines so you can check which objects were measured. Inspect the outlines before trusting the numbers.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Export your measurements",
+          "purpose": "Keep a record you can analyse and report.",
+          "detail": "Save or copy the Results table and also save the processed images and a short note of every parameter (scale, threshold, size limits) so the analysis can be reproduced. Analyze > Tools > Scale Bar can add a scale bar to figures.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Estimating the diameter distribution of electrospun polymer fibres from several SEM fields of view: calibrate each image, measure many fibres, and report the number of fibres and images used.",
+      "images": [
+        {
+          "file": "tutorials/imagej_scale.png",
+          "alt": "Stylized grayscale image of pores with a yellow line drawn along a scale bar and a box describing the Set Scale dialog contents.",
+          "caption": "Calibrating an image with a line on the scale bar (schematic illustration, not a real screenshot)"
+        },
+        {
+          "file": "tutorials/imagej_threshold.png",
+          "alt": "Three panels showing a grayscale image, a histogram with a threshold line, and the resulting binary mask.",
+          "caption": "From grayscale image to threshold to binary mask (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "ImageJ documentation: Analyze menu",
+          "url": "https://imagej.net/ij/docs/menus/analyze.html",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "ImageJ User Guide (PDF)",
+          "url": "https://ImageJ.nih.gov/docs/user-guide-A4booklet.pdf",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "Fiji downloads",
+          "url": "https://imagej.net/software/fiji/downloads",
+          "kind": "Official download"
+        },
+        {
+          "title": "LibreTexts / ASDL: ImageJ processing module",
+          "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_(Analytical_Chemistry)/Analytical_Sciences_Digital_Library/Contextual_Modules/Optical_Properties_of_Gold_Nanoparticles/02_Image_J_Processing",
+          "kind": "Educational resource"
+        },
+        {
+          "title": "University of Otago: measuring particle characteristics with ImageJ (PDF)",
+          "url": "https://www.otago.ac.nz/__data/assets/pdf_file/0023/304349/measuring-particle-characteristics-684706.pdf",
+          "kind": "Educational resource"
+        },
+        {
+          "title": "Melbourne Advanced Microscopy Facility: Fiji video playlist (YouTube)",
+          "url": "https://www.youtube.com/watch?v=1ZR3eztlvLo&list=PLvHJ_gpVJo-S9VIkZ7XJIYll3zpQoL0L7",
+          "kind": "Third-party video (university facility); not an official ImageJ resource"
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "software_id": "originpro",
+      "title": "OriginPro: plotting spectra and fitting peaks",
+      "level": "Beginner to Intermediate",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "A typical workflow for taking exported FTIR, UV-Vis or other instrument data into OriginPro, producing clean figures and extracting peak information.",
+      "warning": "Curve fitting can describe almost any data with enough components. Choose the model on scientific grounds, keep the number of peaks justified, and report fit quality and constraints.",
+      "steps": [
+        {
+          "title": "Export data from the instrument",
+          "purpose": "Get your numbers into a form Origin can import.",
+          "detail": "Export spectra as text/CSV (x and y columns) or another format supported by Origin. Keep the raw files unchanged.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Import data into a worksheet",
+          "purpose": "Create an organised dataset.",
+          "detail": "Use Origin's import tools (for example its Import Wizard or connectors for CSV/Excel) and check that columns are assigned as X and Y with correct units and long names.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Organise the worksheet",
+          "purpose": "Make datasets easy to identify and reuse.",
+          "detail": "Give columns clear names and units, keep one spectrum per Y column or per sheet, and store sample information in column comments.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Plot FTIR or UV-Vis spectra",
+          "purpose": "Visualise and compare spectra.",
+          "detail": "Create a line plot from the selected columns. For FTIR, reverse the x-axis so wavenumber decreases to the right if that is your convention; offset spectra for comparison and label axes with units.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Create a calibration curve",
+          "purpose": "Relate absorbance to concentration.",
+          "detail": "Plot absorbance against known concentration, apply a linear fit, and report slope, intercept and the fit quality. Use the fit only within the concentration range that was measured.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Fit curves",
+          "purpose": "Describe trends with a model.",
+          "detail": "Select a suitable built-in or user-defined fitting function and inspect the residuals rather than relying only on the fit statistic.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Analyse peaks",
+          "purpose": "Locate, separate and integrate peaks.",
+          "detail": "OriginLab describes a Peak Analyzer tool that guides you through baseline creation and subtraction, peak finding and integration, and a Quick Peaks gadget for a region of interest. OriginPro adds extended peak-fitting tools; see the official documentation.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Export publication-quality figures",
+          "purpose": "Prepare figures for reports and papers.",
+          "detail": "Set fonts, line widths and sizes to your target journal or thesis format, then export in a suitable format. Save the Origin project so the figure can be regenerated.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Plotting the carbonyl region of FTIR spectra of a polymer film at several ageing times, fitting overlapping bands, and comparing relative band areas.",
+      "images": [
+        {
+          "file": "tutorials/origin_peakfit.png",
+          "alt": "Line plot showing measured data points, three green component peaks and a teal summed fit.",
+          "caption": "Peak fitting with several components (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "Origin data analysis guide",
+          "url": "https://docs.originlab.com/user-guide/data-analysis/",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "OriginLab website (Learning Center is available inside the program under Help)",
+          "url": "https://www.originlab.com",
+          "kind": "Official website"
+        }
+      ]
+    },
+    {
+      "id": "mnova",
+      "software_id": "mestrenova",
+      "title": "MestReNova: processing a polymer 1H NMR spectrum",
+      "level": "Beginner",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "The standard order of operations for turning raw NMR data (FID) into a clean spectrum with integrals and peak labels.",
+      "warning": "Phase and baseline correction directly affect integrals. Check that integrations are done on a flat baseline, and note that broad polymer signals may need wider integration regions than small-molecule spectra.",
+      "steps": [
+        {
+          "title": "Import the NMR data",
+          "purpose": "Open the raw dataset from the spectrometer.",
+          "detail": "Open the data folder or file saved by the spectrometer. Check that the nucleus, solvent and acquisition parameters are as expected.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Get oriented in the interface",
+          "purpose": "Know the spectrum view, tools and processing panels.",
+          "detail": "The main window shows the spectrum with a toolbar for zooming, phasing, integration and peak picking, plus panels for processing parameters and objects.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Apply the Fourier transform",
+          "purpose": "Convert the time-domain FID to a frequency-domain spectrum.",
+          "detail": "Processing normally applies the Fourier transform when data are opened; review the apodization (window) and zero-filling settings if the line shape needs adjusting.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Correct the phase",
+          "purpose": "Make all peaks purely absorptive.",
+          "detail": "Apply automatic phase correction, then adjust manually if peaks remain distorted.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Correct the baseline",
+          "purpose": "Flatten the baseline so integrals are meaningful.",
+          "detail": "Use an automatic baseline correction and inspect the result, especially under broad polymer signals.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Reference the chemical shift",
+          "purpose": "Place peaks on the correct ppm scale.",
+          "detail": "Set a known reference signal (for example the residual solvent peak or an internal standard) to its accepted value.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Integrate",
+          "purpose": "Obtain relative proton counts for composition or end-group analysis.",
+          "detail": "Define integration regions around the signals of interest and normalise to a signal with a known number of protons.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Pick peaks and annotate",
+          "purpose": "Report chemical shifts.",
+          "detail": "Use peak picking and label only meaningful signals.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Export the spectrum",
+          "purpose": "Prepare figures and records.",
+          "detail": "Export figures in a suitable format and save the processed document so the analysis can be reproduced.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Estimating copolymer composition from the ratio of integrals of two characteristic signals, after verifying phase, baseline and that signals do not overlap.",
+      "images": [
+        {
+          "file": "tutorials/nmr_processing.png",
+          "alt": "Two panels of an NMR-like spectrum: one with phase and baseline distortion, one after correction.",
+          "caption": "Before and after phase and baseline correction (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Mnova NMR (Mestrelab)",
+          "url": "https://mestrelab.com/software/mnova/nmr/",
+          "kind": "Official website"
+        },
+        {
+          "title": "Mestrelab downloads (software and manual)",
+          "url": "https://mestrelab.com/download/mnova/",
+          "kind": "Official download"
+        }
+      ]
+    },
+    {
+      "id": "gwyddion",
+      "software_id": "gwyddion",
+      "title": "Gwyddion: levelling and roughness analysis of AFM data",
+      "level": "Beginner to Intermediate",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "A basic workflow for preparing AFM height data and extracting roughness values.",
+      "warning": "Roughness values depend on scan size, resolution, levelling and filtering. Always report these along with the roughness parameter, and compare only measurements made under comparable conditions.",
+      "steps": [
+        {
+          "title": "Import AFM data",
+          "purpose": "Open the height map saved by the microscope.",
+          "detail": "Open the scan file in Gwyddion and confirm that dimensions, units and channels are read correctly. If the format is not supported, check the supported-formats list in the user guide or export from the instrument software.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Inspect the topography",
+          "purpose": "Understand what the image shows before processing.",
+          "detail": "Look at the height channel and line profiles; note scan size and any obvious artefacts such as streaks, noise or tilt.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Level the data",
+          "purpose": "Remove sample tilt and background curvature.",
+          "detail": "Apply plane levelling first, and further background removal only if justified. Leveling strongly affects roughness values.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Correct scan-line artefacts",
+          "purpose": "Reduce line-to-line offsets typical of AFM.",
+          "detail": "Use the row-alignment or related correction tools if offsets between scan lines are visible.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Filter noise carefully",
+          "purpose": "Reduce noise without removing real features.",
+          "detail": "Apply mild filtering only if needed and document it, because filtering changes roughness values.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Measure roughness",
+          "purpose": "Quantify the surface.",
+          "detail": "Use Gwyddion's statistical and ISO-roughness evaluation tools to obtain parameters such as Ra and Rq and state which were used.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Export results",
+          "purpose": "Save images, profiles and values.",
+          "detail": "Export processed images, line profiles and the numerical results, and save the Gwyddion file to keep the processing history.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Comparing the roughness of a polymer film before and after a surface treatment using scans of the same size and resolution processed in the same way.",
+      "images": [
+        {
+          "file": "tutorials/gwyddion_level.png",
+          "alt": "Two height maps of the same surface, one dominated by tilt and the other after plane levelling.",
+          "caption": "Effect of plane levelling (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Gwyddion user guide",
+          "url": "https://gwyddion.net/documentation/user-guide-en/",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "Gwyddion feature overview",
+          "url": "https://gwyddion.net/features.php",
+          "kind": "Official documentation"
+        }
+      ]
+    },
+    {
+      "id": "topspin",
+      "software_id": "topspin",
+      "title": "Bruker TopSpin: basic off-line NMR processing",
+      "level": "Beginner to Intermediate",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "An overview of the basic processing sequence in TopSpin for Bruker NMR data.",
+      "warning": "Free academic access to TopSpin requires registration and a licence request with Bruker. Check the current terms on Bruker's pages.",
+      "steps": [
+        {
+          "title": "Obtain and install TopSpin",
+          "purpose": "Get the software for off-line processing.",
+          "detail": "Create a Bruker account, download TopSpin from Bruker's NMR software downloads page and request the academic licence if you qualify.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Open your data",
+          "purpose": "Load the dataset.",
+          "detail": "Open the Bruker data folder in TopSpin and confirm the experiment type and nucleus.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Fourier transform",
+          "purpose": "Convert the FID to a spectrum.",
+          "detail": "Run the standard processing, checking window function and zero-filling if line shape needs adjusting.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Phase correction",
+          "purpose": "Make signals purely absorptive.",
+          "detail": "Use automatic phasing and refine manually if needed.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Baseline correction",
+          "purpose": "Flatten the baseline.",
+          "detail": "Apply an automatic baseline correction and review it under broad signals.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Reference and integrate",
+          "purpose": "Calibrate the ppm axis and obtain relative intensities.",
+          "detail": "Reference to a known signal, then define integration regions and normalise to a signal with known proton count.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Export",
+          "purpose": "Produce figures and records.",
+          "detail": "Export the spectrum or save a processed dataset for documentation.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Processing a 1H spectrum of a synthesised polymer to confirm end-group signals and estimate Mn from integrals when applicable.",
+      "images": [
+        {
+          "file": "tutorials/nmr_processing.png",
+          "alt": "Two panels of an NMR-like spectrum: one with phase and baseline distortion, one after correction.",
+          "caption": "Before and after phase and baseline correction (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "TopSpin overview (Bruker)",
+          "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/topspin.html",
+          "kind": "Official website"
+        },
+        {
+          "title": "TopSpin FAQ (Bruker)",
+          "url": "https://www.bruker.com/pl/products-and-solutions/mr/nmr-software/topspin-faqs.html",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "Bruker NMR software downloads",
+          "url": "https://www.bruker.com/service/support-upgrades/software-downloads/nmr.html",
+          "kind": "Official download"
+        }
+      ]
+    },
+    {
+      "id": "thermal",
+      "software_id": "proteus",
+      "title": "Thermal-analysis software: reading DSC and TGA data (NETZSCH Proteus and TA TRIOS)",
+      "level": "Beginner",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "An introduction to analysing DSC and TGA curves with the manufacturer software. NETZSCH Proteus and TA Instruments TRIOS are designed for their own manufacturers' instruments and data.",
+      "warning": "Both programs offer automatic evaluation features. Use them as a starting point and always inspect the placement of tangents, limits and onset/midpoint choices yourself, then report which criteria you used.",
+      "steps": [
+        {
+          "title": "Open the measurement",
+          "purpose": "Load the data file recorded by the instrument.",
+          "detail": "Open the file in the software supplied for your instrument family (Proteus for NETZSCH data; TRIOS for supported TA Instruments data).",
+          "level": "Beginner"
+        },
+        {
+          "title": "Check the experiment record",
+          "purpose": "Confirm sample mass, program and atmosphere.",
+          "detail": "Review method details stored with the data before interpreting results.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Identify thermal events in DSC",
+          "purpose": "Recognise Tg, crystallization and melting.",
+          "detail": "Look for a step (glass transition), exothermic peaks (crystallization or cure) and endothermic peaks (melting). Check the exo-up/exo-down convention of the plot.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Evaluate the glass transition",
+          "purpose": "Report Tg consistently.",
+          "detail": "Set evaluation limits on either side of the step and report onset, midpoint or endset, always stating which.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Evaluate peaks",
+          "purpose": "Get temperatures and enthalpies.",
+          "detail": "Define the peak integration range and baseline type; report peak temperature and enthalpy and keep the same baseline convention across samples.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Interpret TGA steps",
+          "purpose": "Quantify mass loss.",
+          "detail": "Mark the onset of each step and read the mass loss between defined limits; note the atmosphere and heating rate; read residue at a stated temperature.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Export plots and results",
+          "purpose": "Share and archive your analysis.",
+          "detail": "Export curves, tables and reports in the formats your software supports; export numerical data if you plan to plot in another program.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Using the DSC second heating scan to report Tg and Tm of a polymer, and TGA under nitrogen to report decomposition onset and residue.",
+      "images": [
+        {
+          "file": "tutorials/thermal_tg.png",
+          "alt": "Line plot of a glass-transition step with onset, midpoint and endset labelled.",
+          "caption": "Onset, midpoint and endset of a glass transition (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "NETZSCH Proteus software page",
+          "url": "https://analyzing-testing.netzsch.com/en/products/software/proteus",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "TRIOS software overview (TA Instruments)",
+          "url": "https://www.tainstruments.com/trios-software/",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "TA Instruments software downloads",
+          "url": "https://www.tainstruments.com/support/software-downloads-support/downloads/",
+          "kind": "Official download"
+        }
+      ]
+    },
+    {
+      "id": "bet",
+      "software_id": "microactive",
+      "title": "MicroActive: reading a gas-adsorption isotherm and BET surface area",
+      "level": "Intermediate",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "How to approach BET and pore analysis of nitrogen adsorption data with Micromeritics MicroActive. Many other manufacturers provide their own software with similar models.",
+      "warning": "BET area is only meaningful when a suitable pressure range is selected. Follow the selection criteria in ISO 9277 and the IUPAC recommendations, and treat pore-size distributions as model-dependent. Polymer samples may change during degassing.",
+      "steps": [
+        {
+          "title": "Prepare and measure the sample",
+          "purpose": "Obtain a reliable isotherm.",
+          "detail": "Degas the sample under conditions that do not damage the polymer, record the degassed mass, then measure the adsorption (and desorption) isotherm.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Open the isotherm data",
+          "purpose": "Load the measured data into the analysis software.",
+          "detail": "MicroActive evaluates isotherm data from Micromeritics instruments; make sure the correct sample mass is used.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Look at the isotherm shape",
+          "purpose": "Understand the pore structure qualitatively.",
+          "detail": "Compare the shape with the IUPAC isotherm types and note any hysteresis loop, which indicates capillary condensation in mesopores.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Choose the BET pressure range",
+          "purpose": "Pick the region where BET theory is applied.",
+          "detail": "Use the interactive range selection and check the criteria in ISO 9277 and the IUPAC report, rather than using a fixed range automatically.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Read the BET surface area",
+          "purpose": "Report the specific surface area.",
+          "detail": "Record the surface area, the C constant and the fit quality, together with the pressure range used.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Explore pore-size models",
+          "purpose": "Estimate pore volume and size distributions.",
+          "detail": "MicroActive offers several models (for example BJH, t-plot and DFT-based methods). Choose one appropriate to the pore type and report the model and assumptions.",
+          "level": "Intermediate"
+        },
+        {
+          "title": "Export the report",
+          "purpose": "Archive the results.",
+          "detail": "Create a report that lists model, range and parameters, and export isotherm data for plotting elsewhere.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Comparing the BET surface area of two porous polymer networks prepared with different porogens, using identical degassing and the same BET range criteria.",
+      "images": [
+        {
+          "file": "tutorials/bet_linear.png",
+          "alt": "Plot of the BET transform with the linear fitting region shaded.",
+          "caption": "A linear region of the BET transform (schematic illustration, not a real screenshot)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "MicroActive reporting software (Micromeritics)",
+          "url": "https://learn.micromeritics.com/?p=58737",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "ISO 9277:2022 (BET method)",
+          "url": "https://www.iso.org/standard/71014.html",
+          "kind": "Standard"
+        },
+        {
+          "title": "IUPAC Technical Report on physisorption (Thommes et al., 2015)",
+          "url": "https://doi.org/10.1515/pac-2014-1117",
+          "kind": "Peer-reviewed / IUPAC"
+        }
+      ]
+    },
+    {
+      "id": "tem_software",
+      "software_id": "digitalmicrograph",
+      "title": "TEM software: viewing images and checking calibration (Velox and DigitalMicrograph)",
+      "level": "Beginner",
+      "basis": "General workflow: steps describe the typical order of operations. Menu names and button locations differ between versions, so follow the official documentation linked below for your version.",
+      "intro": "Basics of opening TEM images, reading metadata and doing simple measurements. Velox is used with Thermo Fisher instruments; DigitalMicrograph is used with Gatan cameras and files.",
+      "warning": "Always verify the scale calibration of an image against a known standard or the instrument record before measuring, and avoid saving measurement images in lossy formats.",
+      "steps": [
+        {
+          "title": "Open the image in the right software",
+          "purpose": "Use the program that matches the file type.",
+          "detail": "Open files from Thermo Fisher instruments in Velox, or Gatan files (such as .dm4) in DigitalMicrograph. The free DigitalMicrograph offline version is described on Gatan's site.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Review image metadata",
+          "purpose": "Know the magnification, voltage and pixel size.",
+          "detail": "Check the metadata stored with the image; it contains the calibration information used for scale bars and measurements.",
+          "level": "Beginner"
+        },
+        {
+          "title": "View and adjust the display",
+          "purpose": "See features clearly without altering the data.",
+          "detail": "Adjust contrast for viewing; keep the original data intact.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Check the scale calibration",
+          "purpose": "Make sure measurements are valid.",
+          "detail": "Compare the scale bar with a feature of known size, or consult the instrument's calibration record.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Make basic measurements",
+          "purpose": "Measure distances or particle diameters.",
+          "detail": "Use line or region tools to measure features and record sample statistics from many particles, not a single one.",
+          "level": "Beginner"
+        },
+        {
+          "title": "Export for analysis",
+          "purpose": "Take the data into other programs.",
+          "detail": "Export images in a lossless format with a scale bar for reports, or into ImageJ for further analysis.",
+          "level": "Beginner"
+        }
+      ],
+      "polymer_example": "Measuring the diameters of nanoparticles in a polymer nanocomposite from several TEM images and reporting the number of particles analysed.",
+      "images": [],
+      "resources": [
+        {
+          "title": "Velox software (Thermo Fisher Scientific)",
+          "url": "https://www.thermofisher.com/de/en/home/electron-microscopy/products/software-em-3d-vis/velox-software.html",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "DigitalMicrograph software (Gatan)",
+          "url": "https://www.gatan.com/Products/TEM-Software/DigitalMicrograph-Software",
+          "kind": "Official documentation"
+        },
+        {
+          "title": "DigitalMicrograph free offline download page",
+          "url": "https://www.gatan.com/Software/Downloads/DigitalMicrograph_Free",
+          "kind": "Official download"
+        }
+      ]
+    }
+  ]
+}

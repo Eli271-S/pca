@@ -1,0 +1,5 @@
+streamlit>=1.40
+plotly>=5.20
+# Optional (only to regenerate the schematic figures with tools/generate_figures.py):
+# numpy
+# matplotlib

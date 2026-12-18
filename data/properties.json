@@ -1,0 +1,439 @@
+{
+  "properties": [
+    {
+      "id": "porosity",
+      "name": "Porosity",
+      "meaning": "The void space in a material: how much there is, how large the pores are and whether they are connected. The value depends on the method, because gas adsorption, mercury intrusion and image analysis each probe pores differently.",
+      "techniques": [
+        {
+          "id": "bet",
+          "role": "Primary",
+          "why": "Isotherm shape and pore models describe micro- and mesopores reachable by the gas.",
+          "provides": "Gas-accessible surface area, pore volume and pore-size information (model-dependent).",
+          "limitations": "Sample is degassed and measured dry; closed pores are not detected."
+        },
+        {
+          "id": "porosimetry",
+          "role": "Primary",
+          "why": "Pressure-driven mercury intrusion covers meso- to macropores.",
+          "provides": "Pore-throat size distribution, total pore volume and densities.",
+          "limitations": "High pressure can crush soft polymers; assumes cylindrical pores."
+        },
+        {
+          "id": "sem",
+          "role": "Complementary",
+          "why": "Shows what pores look like on a surface or fracture surface.",
+          "provides": "Apparent pore size and shape from images.",
+          "limitations": "2D, threshold-dependent and not representative of the full 3D pore network."
+        },
+        {
+          "id": "tem",
+          "role": "Complementary",
+          "why": "Reveals nanoscale pores in ultrathin sections.",
+          "provides": "Local nanoscale pore structure.",
+          "limitations": "Tiny sampled area; sample preparation can alter pores."
+        }
+      ],
+      "comparison": "These methods answer different questions. BET and porosimetry quantify accessible pore volume and size over different ranges, while SEM and TEM show morphology. Image-based porosity should not be reported as equivalent to gas-adsorption or intrusion results."
+    },
+    {
+      "id": "surface_morphology",
+      "name": "Surface morphology",
+      "meaning": "The shape and texture of a surface, from micrometre-scale features to nanometre-scale roughness.",
+      "techniques": [
+        {
+          "id": "sem",
+          "role": "Primary",
+          "why": "High-resolution images with large depth of field.",
+          "provides": "Surface features and fracture-surface morphology.",
+          "limitations": "Insulating polymers need coating or low-voltage imaging; no direct height values."
+        },
+        {
+          "id": "afm",
+          "role": "Primary",
+          "why": "Tip scanning gives true height maps.",
+          "provides": "Quantitative topography and roughness.",
+          "limitations": "Small scan areas; tip artefacts."
+        },
+        {
+          "id": "optical",
+          "role": "Complementary",
+          "why": "Fast survey of micrometre-scale texture, including polarized-light structure.",
+          "provides": "Spherulites, defects and coarse morphology.",
+          "limitations": "Resolution limited to roughly the micrometre scale."
+        }
+      ],
+      "comparison": "Use optical microscopy for a quick overview, SEM for detailed images of larger areas, and AFM when quantitative height or roughness is needed."
+    },
+    {
+      "id": "specific_surface_area",
+      "name": "Specific surface area",
+      "meaning": "Surface area per unit mass (m2/g), usually the area accessible to a probe gas.",
+      "techniques": [
+        {
+          "id": "bet",
+          "role": "Primary",
+          "why": "BET analysis of a gas-adsorption isotherm is the standard approach.",
+          "provides": "Specific surface area accessible to the probe gas.",
+          "limitations": "Needs degassing; results depend on the pressure range chosen and the probe molecule."
+        },
+        {
+          "id": "porosimetry",
+          "role": "Complementary",
+          "why": "Intrusion data can be converted to an area under model assumptions.",
+          "provides": "Model-based area estimate for macro/mesopores.",
+          "limitations": "Not equivalent to BET area; assumptions are strong."
+        }
+      ],
+      "comparison": "BET is the reference method here. Image-based estimates of surface area or porosity from SEM are not equivalent to a BET value."
+    },
+    {
+      "id": "particle_size",
+      "name": "Particle size",
+      "meaning": "The size of particles, droplets or aggregates; the number you get depends on the definition (hydrodynamic, projected, equivalent diameter).",
+      "techniques": [
+        {
+          "id": "dls",
+          "role": "Primary",
+          "why": "Fast measurement of particles in dispersion.",
+          "provides": "Hydrodynamic diameter and polydispersity (intensity-weighted).",
+          "limitations": "Large particles dominate; assumes sphere-equivalent behaviour."
+        },
+        {
+          "id": "tem",
+          "role": "Primary",
+          "why": "Direct imaging of nanoparticles.",
+          "provides": "Dry size and shape of individual particles.",
+          "limitations": "Small statistics; drying and preparation can change particles."
+        },
+        {
+          "id": "sem",
+          "role": "Complementary",
+          "why": "Images larger particles and agglomerates.",
+          "provides": "Particle size and shape from images.",
+          "limitations": "Needs enough particles and careful image analysis."
+        },
+        {
+          "id": "afm",
+          "role": "Complementary",
+          "why": "Height of particles on a flat substrate.",
+          "provides": "Height-based size information.",
+          "limitations": "Lateral size is distorted by tip shape."
+        }
+      ],
+      "comparison": "DLS and microscopy measure different quantities and are not expected to match exactly. Report which definition was used."
+    },
+    {
+      "id": "molecular_weight",
+      "name": "Molecular weight and molecular weight distribution",
+      "meaning": "Average chain mass (Mn, Mw) and the breadth of the distribution (dispersity).",
+      "techniques": [
+        {
+          "id": "gpc",
+          "role": "Primary",
+          "why": "Separates chains by size to give the distribution.",
+          "provides": "Mn, Mw, dispersity and the distribution curve.",
+          "limitations": "Relative to calibration standards unless absolute detection is used; polymer must be soluble."
+        },
+        {
+          "id": "nmr",
+          "role": "Complementary",
+          "why": "End-group analysis can give Mn for low-molecular-weight polymers.",
+          "provides": "Mn estimate when end groups are visible and well defined.",
+          "limitations": "Not applicable to high molecular weights; gives no distribution."
+        },
+        {
+          "id": "rheology",
+          "role": "Complementary",
+          "why": "Melt viscosity and moduli are sensitive to molecular weight and branching.",
+          "provides": "Indirect indication of molecular-weight differences.",
+          "limitations": "Not a direct measure; needs models and consistent conditions."
+        }
+      ],
+      "comparison": "GPC/SEC is the standard route to the distribution. NMR and rheology provide supporting or indirect information and do not replace it."
+    },
+    {
+      "id": "functional_groups",
+      "name": "Functional groups",
+      "meaning": "The characteristic chemical groups present in a polymer (e.g. carbonyl, hydroxyl, aromatic rings).",
+      "techniques": [
+        {
+          "id": "ftir",
+          "role": "Primary",
+          "why": "Group frequencies appear as absorption bands.",
+          "provides": "Presence of functional groups; changes after reaction or degradation.",
+          "limitations": "Overlapping bands; ATR is surface-weighted."
+        },
+        {
+          "id": "raman",
+          "role": "Primary",
+          "why": "Sensitive to different bonds, such as C=C and aromatic modes.",
+          "provides": "Complementary vibrational fingerprint.",
+          "limitations": "Fluorescence and laser damage can interfere."
+        },
+        {
+          "id": "nmr",
+          "role": "Complementary",
+          "why": "Chemical shifts identify groups in defined environments.",
+          "provides": "Quantitative group identification in soluble polymers.",
+          "limitations": "Needs dissolution; lower sensitivity for minor groups."
+        },
+        {
+          "id": "xps",
+          "role": "Complementary",
+          "why": "Chemical states of surface atoms.",
+          "provides": "Surface functional-group information.",
+          "limitations": "Only the top few nanometres; vacuum required."
+        }
+      ],
+      "comparison": "FTIR and Raman follow different selection rules and are often combined. NMR adds connectivity; XPS addresses the surface only."
+    },
+    {
+      "id": "chemical_structure",
+      "name": "Chemical structure",
+      "meaning": "How monomer units are connected: composition, sequence, tacticity and end groups.",
+      "techniques": [
+        {
+          "id": "nmr",
+          "role": "Primary",
+          "why": "Chemical shifts and couplings encode structure.",
+          "provides": "Composition, sequence, tacticity and end-group information.",
+          "limitations": "Requires soluble samples for solution NMR; costly instrument."
+        },
+        {
+          "id": "ftir",
+          "role": "Complementary",
+          "why": "Confirms the presence of expected groups.",
+          "provides": "Functional-group evidence.",
+          "limitations": "Does not give full connectivity."
+        },
+        {
+          "id": "raman",
+          "role": "Complementary",
+          "why": "Adds vibrational information on different bonds.",
+          "provides": "Complementary fingerprint.",
+          "limitations": "Fluorescence can obscure spectra."
+        },
+        {
+          "id": "xps",
+          "role": "Complementary",
+          "why": "Surface elemental composition and bonding.",
+          "provides": "Surface chemistry only.",
+          "limitations": "Not representative of the bulk."
+        }
+      ],
+      "comparison": "NMR is the most structurally informative of these. Vibrational spectroscopy supports it, and XPS covers the surface only."
+    },
+    {
+      "id": "crystallinity",
+      "name": "Crystallinity",
+      "meaning": "The fraction and type of ordered (crystalline) regions in a polymer.",
+      "techniques": [
+        {
+          "id": "xrd",
+          "role": "Primary",
+          "why": "Directly probes ordered structure.",
+          "provides": "Crystalline phases, relative crystallinity, crystallite information.",
+          "limitations": "Separating crystalline peaks from the amorphous halo involves assumptions."
+        },
+        {
+          "id": "dsc",
+          "role": "Primary",
+          "why": "Melting enthalpy relates to the crystalline fraction.",
+          "provides": "Enthalpy-based crystallinity estimate and thermal history effects.",
+          "limitations": "Depends on the reference enthalpy and on heating history."
+        },
+        {
+          "id": "optical",
+          "role": "Complementary",
+          "why": "Polarized light shows crystalline superstructures.",
+          "provides": "Spherulite morphology (largely qualitative).",
+          "limitations": "Not a quantitative crystallinity measure."
+        },
+        {
+          "id": "ftir",
+          "role": "Complementary",
+          "why": "Some bands are sensitive to crystalline order.",
+          "provides": "Semi-quantitative indications with calibration.",
+          "limitations": "System-specific; needs validation."
+        }
+      ],
+      "comparison": "XRD and DSC rest on different principles, so their crystallinity values may differ. Report the method and assumptions used."
+    },
+    {
+      "id": "glass_transition",
+      "name": "Glass transition temperature (Tg)",
+      "meaning": "The temperature region where an amorphous phase changes from glassy to rubbery behaviour. Its value depends on the method, rate and the criterion used to define it.",
+      "techniques": [
+        {
+          "id": "dsc",
+          "role": "Primary",
+          "why": "Detects the step in heat capacity.",
+          "provides": "Tg as onset, midpoint or endset (state which).",
+          "limitations": "Weak for highly crystalline samples; depends on heating rate and history."
+        },
+        {
+          "id": "dma",
+          "role": "Primary",
+          "why": "Very sensitive to the change in stiffness and damping.",
+          "provides": "Tg from E' onset, E'' peak or tan delta peak.",
+          "limitations": "Value depends on frequency and criterion; not identical to DSC."
+        },
+        {
+          "id": "tma",
+          "role": "Complementary",
+          "why": "Detects a change in thermal expansion slope.",
+          "provides": "Tg from the slope change.",
+          "limitations": "Depends on probe, load and geometry."
+        }
+      ],
+      "comparison": "DSC, DMA and TMA define the transition differently and typically give different numbers. Always state the technique, rate or frequency and the criterion."
+    },
+    {
+      "id": "melting_temperature",
+      "name": "Melting temperature (Tm)",
+      "meaning": "The temperature range over which crystalline regions melt.",
+      "techniques": [
+        {
+          "id": "dsc",
+          "role": "Primary",
+          "why": "Melting appears as an endothermic peak.",
+          "provides": "Peak and onset temperatures plus melting enthalpy.",
+          "limitations": "Depends on heating rate and thermal history; multiple peaks can occur."
+        },
+        {
+          "id": "optical",
+          "role": "Complementary",
+          "why": "A hot stage allows direct observation of melting.",
+          "provides": "Visual confirmation of the melting range.",
+          "limitations": "Qualitative; temperature calibration of the stage matters."
+        }
+      ],
+      "comparison": "DSC is the standard quantitative method; a hot stage supports it visually."
+    },
+    {
+      "id": "thermal_stability",
+      "name": "Thermal stability",
+      "meaning": "How a polymer resists decomposition or degradation when heated, in a given atmosphere.",
+      "techniques": [
+        {
+          "id": "tga",
+          "role": "Primary",
+          "why": "Mass loss reveals decomposition onset and steps.",
+          "provides": "Decomposition temperatures, volatile and residue content.",
+          "limitations": "No identification of evolved species unless coupled with other detectors."
+        },
+        {
+          "id": "dsc",
+          "role": "Complementary",
+          "why": "Exotherms and oxidation tests reveal reactive or oxidative behaviour.",
+          "provides": "Oxidative or curing events (method-dependent).",
+          "limitations": "Does not report mass loss."
+        }
+      ],
+      "comparison": "TGA reports mass-loss behaviour and DSC reports thermal events; they should not be treated as interchangeable. Compare results measured under the same atmosphere."
+    },
+    {
+      "id": "mechanical_properties",
+      "name": "Mechanical properties",
+      "meaning": "Strength, stiffness and ductility measured under load.",
+      "techniques": [
+        {
+          "id": "tensile",
+          "role": "Primary",
+          "why": "Direct measurement to failure.",
+          "provides": "Modulus, yield and tensile strength, elongation at break.",
+          "limitations": "Depends on specimen, rate, temperature and conditioning."
+        },
+        {
+          "id": "dma",
+          "role": "Complementary",
+          "why": "Small-strain stiffness over temperature or frequency.",
+          "provides": "Storage modulus and damping.",
+          "limitations": "Does not give failure properties."
+        }
+      ],
+      "comparison": "Tensile tests describe large-strain behaviour and failure; DMA describes small-strain viscoelastic stiffness and damping."
+    },
+    {
+      "id": "viscoelastic_properties",
+      "name": "Viscoelastic properties",
+      "meaning": "The combined elastic (solid-like) and viscous (liquid-like) response of polymers, which depends on time, frequency and temperature.",
+      "techniques": [
+        {
+          "id": "dma",
+          "role": "Primary",
+          "why": "Oscillatory testing of solids over temperature or frequency.",
+          "provides": "Storage and loss moduli and tan delta.",
+          "limitations": "Needs well-defined specimen geometry."
+        },
+        {
+          "id": "rheology",
+          "role": "Primary",
+          "why": "Oscillatory and steady shear testing of melts, solutions and soft solids.",
+          "provides": "G', G'', complex viscosity and flow curves.",
+          "limitations": "Sensitive to loading, thermal history and degradation."
+        }
+      ],
+      "comparison": "DMA and rheometry overlap but are typically applied to different material states: solids and melts/soft materials respectively."
+    },
+    {
+      "id": "surface_wettability",
+      "name": "Surface wettability",
+      "meaning": "How readily a liquid spreads on a surface; related to surface chemistry and roughness.",
+      "techniques": [
+        {
+          "id": "contact_angle",
+          "role": "Primary",
+          "why": "Directly measures the angle formed by a liquid drop.",
+          "provides": "Contact angle, hysteresis and approximate surface energy.",
+          "limitations": "Sensitive to roughness, contamination and drop conditions."
+        },
+        {
+          "id": "xps",
+          "role": "Complementary",
+          "why": "Explains wettability through surface chemistry.",
+          "provides": "Elemental and chemical-state composition of the surface.",
+          "limitations": "Does not measure wetting itself."
+        },
+        {
+          "id": "afm",
+          "role": "Complementary",
+          "why": "Quantifies roughness that influences wetting.",
+          "provides": "Roughness parameters.",
+          "limitations": "Small area; roughness at one scale only."
+        }
+      ],
+      "comparison": "Combine contact-angle results with surface chemistry (XPS) and roughness (AFM) to interpret them."
+    },
+    {
+      "id": "elemental_composition",
+      "name": "Elemental composition",
+      "meaning": "Which elements are present and in what amounts, at the surface or in a small bulk volume.",
+      "techniques": [
+        {
+          "id": "eds",
+          "role": "Primary",
+          "why": "Characteristic X-rays identify elements in an electron microscope.",
+          "provides": "Qualitative and semi-quantitative composition and maps over a micrometre-scale volume.",
+          "limitations": "Limited for light elements and quantification on polymers; coating peaks can interfere."
+        },
+        {
+          "id": "xps",
+          "role": "Primary",
+          "why": "Core-level binding energies identify elements and chemical states.",
+          "provides": "Surface composition (top nanometres) and bonding.",
+          "limitations": "Surface only; vacuum required."
+        },
+        {
+          "id": "tga",
+          "role": "Complementary",
+          "why": "Residue after decomposition indicates inorganic content.",
+          "provides": "Total inorganic residue (not the individual elements).",
+          "limitations": "Does not identify elements."
+        }
+      ],
+      "comparison": "EDS and XPS probe different depths and provide different information. TGA gives only total residue."
+    }
+  ]
+}

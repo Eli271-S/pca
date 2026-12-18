@@ -1,0 +1,1477 @@
+{
+  "categories": [
+    "Microscopy and Morphology",
+    "Spectroscopy",
+    "Thermal Analysis",
+    "Structural and Porosity Analysis",
+    "Molecular Weight and Polymer Properties"
+  ],
+  "techniques": [
+    {
+      "id": "sem",
+      "name": "SEM",
+      "full_name": "Scanning Electron Microscopy",
+      "category": "Microscopy and Morphology",
+      "principle": "A focused electron beam is scanned across the sample surface in vacuum. Secondary electrons mainly give topographic contrast, while backscattered electrons give contrast that depends on average atomic number.",
+      "measures": [
+        "Surface morphology and topography",
+        "Fracture-surface features",
+        "Apparent particle, fibre and pore dimensions (from images)",
+        "Phase or filler distribution where compositional contrast exists"
+      ],
+      "applications": [
+        "Morphology of polymer blends, composites, fibres, films and membranes",
+        "Failure analysis of fracture surfaces",
+        "Examining porous scaffolds and electrospun mats"
+      ],
+      "research_examples": [
+        "Examining cryo-fractured surfaces of a polymer blend to describe its phase morphology.",
+        "Describing fibre diameter and pore appearance in an electrospun membrane."
+      ],
+      "advantages": [
+        "Large depth of field and wide magnification range",
+        "Intuitive, high-resolution surface images",
+        "Can be combined with EDS for elemental information"
+      ],
+      "limitations": [
+        "Gives surface (or fracture-surface) information, not the internal nanoscale structure of an intact sample",
+        "Insulating polymers charge and are often coated or imaged at low voltage",
+        "The electron beam can damage sensitive polymers",
+        "Pore or surface-porosity values from images are apparent, 2D and depend on contrast, threshold and field of view"
+      ],
+      "sample_prep": [
+        "Dry, vacuum-compatible specimen firmly mounted",
+        "Conductive coating (e.g. a thin metal or carbon layer) is common for insulating polymers",
+        "Cryo-fracture is often used to expose internal structure",
+        "Avoid residual solvent and surface contamination"
+      ],
+      "software_ids": [
+        "imagej",
+        "velox"
+      ],
+      "learning_resources": [
+        {
+          "title": "ImageJ docs: Analyze menu (Set Scale, Analyze Particles)",
+          "url": "https://imagej.net/ij/docs/menus/analyze.html"
+        },
+        {
+          "title": "ImageJ User Guide (PDF, NIH)",
+          "url": "https://ImageJ.nih.gov/docs/user-guide-A4booklet.pdf"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "tem",
+          "note": "SEM images the surface (or a fractured surface); TEM transmits electrons through an ultrathin sample to reveal internal nanoscale structure."
+        },
+        {
+          "vs": "bet",
+          "note": "Pore sizes and surface porosity measured from SEM images are apparent, image-based estimates; BET gives specific surface area and gas-accessible porosity of the whole sample."
+        }
+      ],
+      "image": {
+        "file": "techniques/sem.png",
+        "alt": "Stylized grayscale image of a porous polymer surface with dark circular pores and bright rims, drawn as a schematic.",
+        "caption": "Stylized porous surface with secondary-electron-like contrast. This is a schematic, not a real micrograph.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "tem",
+      "name": "TEM",
+      "full_name": "Transmission Electron Microscopy",
+      "category": "Microscopy and Morphology",
+      "principle": "A high-energy electron beam passes through an ultrathin specimen; the transmitted electrons form an image whose contrast arises from thickness, density, diffraction and phase effects.",
+      "measures": [
+        "Internal nanoscale morphology",
+        "Size, shape and dispersion of nanoparticles in a matrix",
+        "Lamellar or phase-separated structure (often after staining)",
+        "Local crystallinity via electron diffraction (instrument-dependent)"
+      ],
+      "applications": [
+        "Polymer nanocomposites and nanoparticle dispersion",
+        "Block-copolymer and blend nanostructure",
+        "Polymer crystal lamellae and fibrils"
+      ],
+      "research_examples": [
+        "Checking whether nanofillers are dispersed or agglomerated inside a polymer matrix.",
+        "Imaging microphase-separated domains in a block copolymer thin section."
+      ],
+      "advantages": [
+        "Very high spatial resolution",
+        "Reveals internal structure, not only the surface",
+        "Diffraction and analytical modes may be available"
+      ],
+      "limitations": [
+        "Specimens must be extremely thin (typically prepared by ultramicrotomy or cryo-methods)",
+        "Polymers are beam-sensitive and can be damaged or altered",
+        "Very small sampled area, so representativeness must be checked",
+        "Staining can introduce artefacts; images are 2D projections"
+      ],
+      "sample_prep": [
+        "Ultrathin sections (e.g. by ultramicrotomy), often at low temperature for soft polymers",
+        "Contrast enhancement by staining is common for organic materials",
+        "Dispersions can be deposited on supported grids",
+        "Handle on clean grids to avoid contamination"
+      ],
+      "software_ids": [
+        "digitalmicrograph",
+        "velox",
+        "imagej"
+      ],
+      "learning_resources": [
+        {
+          "title": "DigitalMicrograph software (Gatan)",
+          "url": "https://www.gatan.com/Products/TEM-Software/DigitalMicrograph-Software"
+        },
+        {
+          "title": "Velox software (Thermo Fisher Scientific)",
+          "url": "https://www.thermofisher.com/de/en/home/electron-microscopy/products/software-em-3d-vis/velox-software.html"
+        },
+        {
+          "title": "ImageJ docs: Analyze menu (Set Scale, Analyze Particles)",
+          "url": "https://imagej.net/ij/docs/menus/analyze.html"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "sem",
+          "note": "TEM reveals internal nanoscale structure through ultrathin samples; SEM is mainly a surface technique."
+        }
+      ],
+      "image": {
+        "file": "techniques/tem.png",
+        "alt": "Stylized image of dark nanoparticles scattered in a light matrix, drawn as a schematic of transmission contrast.",
+        "caption": "Stylized nanoparticles in a polymer matrix. Schematic, not a real micrograph.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "afm",
+      "name": "AFM",
+      "full_name": "Atomic Force Microscopy",
+      "category": "Microscopy and Morphology",
+      "principle": "A sharp tip on a flexible cantilever scans the surface; the cantilever response (deflection, amplitude or phase, depending on the mode) is recorded to build a three-dimensional topography map and, in some modes, maps of mechanical or adhesive contrast.",
+      "measures": [
+        "3D surface topography and height profiles",
+        "Surface roughness parameters",
+        "Phase contrast between regions of different stiffness or adhesion (qualitative unless calibrated)",
+        "Local nanomechanical properties in suitable modes"
+      ],
+      "applications": [
+        "Roughness of films and coatings",
+        "Phase-separated domains in blends and block copolymers",
+        "Fibre and membrane surface texture"
+      ],
+      "research_examples": [
+        "Comparing the roughness of a polymer film before and after surface treatment.",
+        "Visualising lamellae or domains on a thin polymer film."
+      ],
+      "advantages": [
+        "Works in air or liquid, and usually without vacuum or conductive coating",
+        "True 3D height information",
+        "Nanometre-scale vertical resolution"
+      ],
+      "limitations": [
+        "Small scan areas and slow imaging",
+        "Tip shape and wear can create artefacts (tip convolution)",
+        "Soft polymers can be deformed or contaminated by the tip",
+        "Quantitative mechanics requires careful calibration"
+      ],
+      "sample_prep": [
+        "Relatively flat, clean sample firmly attached to a support",
+        "Thin films on smooth substrates are typical",
+        "Minimise dust and handling contamination"
+      ],
+      "software_ids": [
+        "gwyddion"
+      ],
+      "learning_resources": [
+        {
+          "title": "Gwyddion user guide",
+          "url": "https://gwyddion.net/documentation/user-guide-en/"
+        }
+      ],
+      "references": [
+        {
+          "title": "Necas & Klapetek (2012), Gwyddion: an open-source software for SPM data analysis, Cent. Eur. J. Phys. 10, 181",
+          "url": "https://doi.org/10.2478/s11534-011-0096-2",
+          "type": "Peer-reviewed"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "sem",
+          "note": "AFM gives quantitative height information on small areas; SEM covers larger areas but provides image contrast rather than direct height."
+        }
+      ],
+      "image": {
+        "file": "techniques/afm.png",
+        "alt": "Stylized height map of a surface in copper tones with a colour bar labelled height in arbitrary units.",
+        "caption": "Stylized surface topography map. Schematic, not a real AFM scan.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "optical",
+      "name": "Optical Microscopy",
+      "full_name": "Optical (Light) Microscopy",
+      "category": "Microscopy and Morphology",
+      "principle": "Visible light is used to magnify a specimen. Contrast modes such as bright field, polarized light, phase contrast and fluorescence reveal different features; polarized light is especially useful for birefringent (ordered) polymer structures.",
+      "measures": [
+        "Micrometre-scale morphology and texture",
+        "Spherulites and birefringent structures (polarized light)",
+        "Film defects, particle or fibre dimensions",
+        "Melting and crystallization behaviour when combined with a hot stage"
+      ],
+      "applications": [
+        "Crystallization morphology of semicrystalline polymers",
+        "Inspection of films, fibres and blends",
+        "Quick screening before higher-resolution microscopy"
+      ],
+      "research_examples": [
+        "Observing spherulite growth during isothermal crystallization on a hot stage.",
+        "Measuring fibre diameter distribution from calibrated images."
+      ],
+      "advantages": [
+        "Fast, inexpensive and non-destructive",
+        "Minimal sample preparation",
+        "Live observation of processes (e.g. heating, crystallization)"
+      ],
+      "limitations": [
+        "Resolution is limited by the wavelength of light (around the 0.2 micrometre scale)",
+        "Thin or transparent specimens are needed for transmitted-light modes",
+        "Limited depth of field",
+        "Cannot resolve nanoscale structure"
+      ],
+      "sample_prep": [
+        "Thin films or microtomed sections for transmitted light",
+        "Mounting with a coverslip where appropriate",
+        "Use a calibrated stage micrometer for dimensional measurements"
+      ],
+      "software_ids": [
+        "imagej"
+      ],
+      "learning_resources": [
+        {
+          "title": "ImageJ docs: Analyze menu (Set Scale, Analyze Particles)",
+          "url": "https://imagej.net/ij/docs/menus/analyze.html"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "sem",
+          "note": "Optical microscopy resolves micrometre-scale features; SEM and TEM are needed for sub-micrometre structure."
+        }
+      ],
+      "image": {
+        "file": "techniques/optical.png",
+        "alt": "Stylized dark image of several circular spherulites each showing a bright Maltese-cross pattern, drawn as a schematic.",
+        "caption": "Stylized spherulites between crossed polarizers. Schematic, not a real micrograph.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "ftir",
+      "name": "FTIR",
+      "full_name": "Fourier Transform Infrared Spectroscopy",
+      "category": "Spectroscopy",
+      "principle": "Infrared radiation is absorbed at frequencies that match molecular vibrations that change the dipole moment. A Fourier-transform instrument records all frequencies at once, giving a spectrum of absorption versus wavenumber.",
+      "measures": [
+        "Functional groups and characteristic bonds",
+        "Comparison with reference spectra for material identification",
+        "Changes during degradation, curing or surface modification (e.g. carbonyl region)",
+        "Semi-quantitative composition when calibrated"
+      ],
+      "applications": [
+        "Identification of polymers and additives",
+        "Monitoring oxidation, hydrolysis or cure",
+        "Characterising copolymer and blend composition"
+      ],
+      "research_examples": [
+        "Following growth of carbonyl-region bands during photo-oxidation of a polymer film.",
+        "Confirming that a grafting reaction introduced a new functional group."
+      ],
+      "advantages": [
+        "Fast and widely available",
+        "Minimal preparation in ATR mode",
+        "Rich fingerprint information for organic materials"
+      ],
+      "limitations": [
+        "Gives functional-group information, not a complete molecular structure",
+        "ATR probes only the near-surface region and depends on contact quality",
+        "Overlapping bands and water/CO2 interference can complicate interpretation",
+        "Quantification needs calibration"
+      ],
+      "sample_prep": [
+        "ATR: flat sample in good contact with the crystal",
+        "Transmission: thin films or pellets so bands are not saturated",
+        "Record a suitable background before the sample"
+      ],
+      "software_ids": [
+        "spectragryph",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "Spectragryph: licence and citation information",
+          "url": "https://effemm2.de/spectragryph/license_copy.html"
+        },
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "raman",
+          "note": "FTIR and Raman are complementary: IR absorption requires a dipole-moment change, whereas Raman depends on polarizability, so some bands are strong in one and weak in the other."
+        },
+        {
+          "vs": "nmr",
+          "note": "FTIR indicates which functional groups are present; NMR gives detailed connectivity and composition."
+        }
+      ],
+      "image": {
+        "file": "techniques/ftir.png",
+        "alt": "Line plot of an idealized infrared absorbance spectrum with labelled regions for C-H, carbonyl and C-O stretching, wavenumber decreasing to the right.",
+        "caption": "Idealized FTIR spectrum of a generic carbonyl-containing polymer. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "raman",
+      "name": "Raman Spectroscopy",
+      "full_name": "Raman Spectroscopy",
+      "category": "Spectroscopy",
+      "principle": "Monochromatic (laser) light is scattered inelastically by molecules; the energy shift corresponds to vibrational energies. Raman intensity depends on changes in polarizability.",
+      "measures": [
+        "Molecular fingerprint and functional groups",
+        "Bonds that are weak in IR, such as C=C and aromatic ring modes",
+        "Carbon-based fillers (e.g. graphitic and defect bands)",
+        "Orientation or crystallinity indicators in some systems"
+      ],
+      "applications": [
+        "Identification of polymers and fillers",
+        "Mapping chemical distribution in blends and composites",
+        "Characterising carbon nanomaterials in polymer matrices"
+      ],
+      "research_examples": [
+        "Confirming the presence and state of a carbon filler in a composite.",
+        "Mapping the distribution of two polymer phases in a blend film."
+      ],
+      "advantages": [
+        "Little or no sample preparation",
+        "Complementary to FTIR",
+        "Small spot size and mapping capability"
+      ],
+      "limitations": [
+        "Fluorescence can mask the Raman signal",
+        "Laser heating can damage sensitive polymers",
+        "Inherently weak signal; laser wavelength and power must be chosen carefully"
+      ],
+      "sample_prep": [
+        "Usually none for solids and liquids",
+        "Choose a laser wavelength that minimises fluorescence",
+        "Use low laser power on heat-sensitive samples"
+      ],
+      "software_ids": [
+        "spectragryph",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "Spectragryph: licence and citation information",
+          "url": "https://effemm2.de/spectragryph/license_copy.html"
+        },
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "ftir",
+          "note": "Raman and FTIR obey different selection rules and are best used together rather than treated as interchangeable."
+        }
+      ],
+      "image": {
+        "file": "techniques/raman.png",
+        "alt": "Line plot of an idealized Raman spectrum with sharp peaks labelled ring-breathing-type band, C=C stretch region, aromatic C-H and aliphatic C-H.",
+        "caption": "Idealized Raman spectrum of a generic aromatic-containing polymer. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "uvvis",
+      "name": "UV-Vis Spectroscopy",
+      "full_name": "Ultraviolet-Visible Spectroscopy",
+      "category": "Spectroscopy",
+      "principle": "Light in the ultraviolet and visible range is absorbed when electrons are excited between energy levels. Absorbance relates to concentration through the Beer-Lambert law under suitable conditions.",
+      "measures": [
+        "Absorption bands of chromophores and conjugated systems",
+        "Concentration of absorbing species using a calibration curve",
+        "Optical transparency of films",
+        "Optical band-gap estimates (with an appropriate analysis)"
+      ],
+      "applications": [
+        "Quantifying dyes, additives or chromophore-labelled polymers",
+        "Monitoring reaction kinetics",
+        "Transparency of polymer films; features of nanoparticle dispersions"
+      ],
+      "research_examples": [
+        "Building a calibration curve to quantify a dye released from a polymer matrix.",
+        "Comparing the transmittance of films with and without a UV absorber."
+      ],
+      "advantages": [
+        "Simple, quick and inexpensive",
+        "Well suited to quantitative work with calibration",
+        "Applicable to solutions and films"
+      ],
+      "limitations": [
+        "Many polymers lack distinctive chromophores",
+        "Low structural specificity",
+        "Scattering from turbid samples can distort spectra",
+        "Absorbance must stay in a suitable range for reliable quantification"
+      ],
+      "sample_prep": [
+        "Dilute solutions in a solvent transparent in the range of interest",
+        "Quartz cuvettes or substrates for UV measurements",
+        "Record a solvent or blank baseline"
+      ],
+      "software_ids": [
+        "originpro",
+        "spectragryph"
+      ],
+      "learning_resources": [
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        },
+        {
+          "title": "Spectragryph: licence and citation information",
+          "url": "https://effemm2.de/spectragryph/license_copy.html"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "ftir",
+          "note": "UV-Vis probes electronic transitions (chromophores); FTIR probes vibrations (functional groups)."
+        }
+      ],
+      "image": {
+        "file": "techniques/uvvis.png",
+        "alt": "Line plot of an idealized UV absorption spectrum with an aromatic chromophore band near 260 nanometres.",
+        "caption": "Idealized UV-Vis absorption spectrum. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "nmr",
+      "name": "NMR",
+      "full_name": "Nuclear Magnetic Resonance Spectroscopy",
+      "category": "Spectroscopy",
+      "principle": "Nuclei with spin placed in a strong magnetic field absorb radio-frequency radiation at frequencies that depend on their chemical environment (chemical shift). The resulting spectrum encodes molecular structure and composition.",
+      "measures": [
+        "Chemical structure and connectivity",
+        "Copolymer composition and monomer sequence information",
+        "Tacticity and end groups",
+        "Monomer conversion; molecular weight for low-molecular-weight polymers by end-group analysis"
+      ],
+      "applications": [
+        "Structure confirmation of synthesised polymers",
+        "Composition of copolymers and blends",
+        "Reaction monitoring and end-group analysis"
+      ],
+      "research_examples": [
+        "Determining the copolymer composition from integrals of characteristic signals.",
+        "Estimating monomer conversion during a polymerization."
+      ],
+      "advantages": [
+        "Detailed, quantitative structural information",
+        "Non-destructive",
+        "Solution and solid-state methods are available"
+      ],
+      "limitations": [
+        "Solution NMR generally needs a soluble polymer in a deuterated solvent",
+        "Broad signals for high-molecular-weight polymers",
+        "Lower sensitivity for minor components and for some nuclei (e.g. 13C)",
+        "Requires access to costly instrumentation"
+      ],
+      "sample_prep": [
+        "Dissolve the polymer completely in a suitable deuterated solvent",
+        "Use enough material for the nucleus of interest (instrument dependent)",
+        "Remove residual solids; consider a chemical-shift reference"
+      ],
+      "software_ids": [
+        "mestrenova",
+        "topspin",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "Mnova NMR (Mestrelab)",
+          "url": "https://mestrelab.com/software/mnova/nmr/"
+        },
+        {
+          "title": "TopSpin FAQ (Bruker)",
+          "url": "https://www.bruker.com/pl/products-and-solutions/mr/nmr-software/topspin-faqs.html"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "gpc",
+          "note": "NMR identifies chemical structure and composition; GPC/SEC reports molecular-weight distribution. Neither replaces the other."
+        },
+        {
+          "vs": "ftir",
+          "note": "NMR provides detailed connectivity; FTIR mainly confirms functional groups."
+        }
+      ],
+      "image": {
+        "file": "techniques/nmr.png",
+        "alt": "Line plot of an idealized proton NMR spectrum with broad aromatic signals near 6.5 to 7 ppm and backbone signals near 1.5 to 2 ppm, ppm axis decreasing to the right.",
+        "caption": "Idealized 1H NMR spectrum of a generic aromatic vinyl polymer. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "xps",
+      "name": "XPS",
+      "full_name": "X-ray Photoelectron Spectroscopy",
+      "category": "Spectroscopy",
+      "principle": "X-rays eject core-level electrons from the sample; their measured kinetic energies give binding energies that identify elements and, through small shifts, their chemical states. Only the outermost few nanometres contribute.",
+      "measures": [
+        "Elemental composition of the surface (except hydrogen and helium)",
+        "Chemical states and bonding environments",
+        "Success of surface treatments such as plasma, grafting or coating"
+      ],
+      "applications": [
+        "Surface modification and functionalization of polymers",
+        "Contamination and surface-segregation studies",
+        "Thin-film chemistry"
+      ],
+      "research_examples": [
+        "Quantifying oxygen-containing groups introduced by plasma treatment.",
+        "Detecting surface enrichment of an additive."
+      ],
+      "advantages": [
+        "Highly surface sensitive",
+        "Provides chemical-state information, not only elements",
+        "Quantitative with proper analysis"
+      ],
+      "limitations": [
+        "Requires ultra-high vacuum",
+        "Samples must be vacuum-compatible and can be altered by X-rays",
+        "Charging of insulating polymers must be managed",
+        "Surface-only: not representative of the bulk"
+      ],
+      "sample_prep": [
+        "Clean, dry, vacuum-compatible samples",
+        "Handle with clean tools; avoid contamination from packaging and fingerprints",
+        "Report how charging was compensated and how spectra were referenced"
+      ],
+      "software_ids": [
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "eds",
+          "note": "XPS probes the top few nanometres and gives chemical states; EDS probes a micrometre-scale volume and gives mainly elemental information."
+        }
+      ],
+      "image": {
+        "file": "techniques/xps.png",
+        "alt": "Line plot of an idealized XPS survey spectrum with peaks labelled O 1s, N 1s and C 1s, binding energy decreasing to the right.",
+        "caption": "Idealized XPS survey spectrum of an organic surface. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "eds",
+      "name": "EDS/EDX",
+      "full_name": "Energy Dispersive X-ray Spectroscopy",
+      "category": "Spectroscopy",
+      "principle": "An electron beam (in an SEM or TEM) excites atoms so that they emit characteristic X-rays. An energy-dispersive detector sorts these X-rays by energy to identify the elements present.",
+      "measures": [
+        "Elemental composition (qualitative and semi-quantitative)",
+        "Elemental maps and line scans",
+        "Distribution of inorganic fillers and contaminants"
+      ],
+      "applications": [
+        "Locating fillers or particles in polymer composites",
+        "Identifying inorganic contaminants or residues",
+        "Supporting SEM and TEM observations"
+      ],
+      "research_examples": [
+        "Mapping the distribution of a metal-containing filler on a fracture surface.",
+        "Identifying the elemental nature of a particle seen in an SEM image."
+      ],
+      "advantages": [
+        "Convenient add-on to electron microscopes",
+        "Fast elemental screening and mapping",
+        "Works with the same sample prepared for microscopy"
+      ],
+      "limitations": [
+        "Poor sensitivity to the lightest elements and limited quantification for polymers",
+        "X-rays arise from a micrometre-scale volume in bulk samples, limiting spatial resolution",
+        "Peak overlaps and coating elements can interfere (e.g. a conductive coating adds its own peaks)",
+        "Does not give chemical-state or bonding information"
+      ],
+      "sample_prep": [
+        "Same as for SEM or TEM",
+        "Prefer a carbon coating or no coating if the coating element would interfere",
+        "Flat, clean regions give more reliable quantification"
+      ],
+      "software_ids": [
+        "velox"
+      ],
+      "learning_resources": [
+        {
+          "title": "Velox software (Thermo Fisher Scientific)",
+          "url": "https://www.thermofisher.com/de/en/home/electron-microscopy/products/software-em-3d-vis/velox-software.html"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "xps",
+          "note": "EDS reports elemental composition from a micrometre-scale volume; XPS reports surface composition and chemical states from the top few nanometres."
+        }
+      ],
+      "image": {
+        "file": "techniques/eds.png",
+        "alt": "Line plot of an idealized EDS spectrum with peaks labelled carbon K-alpha, oxygen K-alpha and a gold M peak from a conductive coating.",
+        "caption": "Idealized EDS spectrum of a sputter-coated polymer. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "dsc",
+      "name": "DSC",
+      "full_name": "Differential Scanning Calorimetry",
+      "category": "Thermal Analysis",
+      "principle": "The heat flow to a sample and to a reference is compared while both follow a controlled temperature program. Transitions that absorb or release heat, or change heat capacity, appear as steps or peaks.",
+      "measures": [
+        "Glass transition temperature (Tg)",
+        "Melting and crystallization temperatures",
+        "Enthalpies of melting and crystallization (used to estimate crystallinity)",
+        "Curing and oxidation behaviour; heat capacity"
+      ],
+      "applications": [
+        "Thermal transitions of thermoplastics, thermosets and elastomers",
+        "Degree of crystallinity and effect of processing history",
+        "Cure monitoring and blend miscibility screening"
+      ],
+      "research_examples": [
+        "Comparing Tg and melting behaviour of a polymer before and after adding a plasticizer.",
+        "Estimating crystallinity from the melting enthalpy relative to a reference value."
+      ],
+      "advantages": [
+        "Small sample amounts",
+        "Direct measurement of transition temperatures and enthalpies",
+        "Well established, with standardized procedures"
+      ],
+      "limitations": [
+        "Results depend on thermal history and heating rate, so a first and second heating scan often differ",
+        "Weak Tg in highly crystalline samples and overlapping events can be hard to interpret",
+        "Crystallinity values depend on the reference enthalpy used",
+        "Does not identify the chemical nature of an event"
+      ],
+      "sample_prep": [
+        "Small, representative sample with good thermal contact in the pan",
+        "Record sample mass accurately and keep it consistent between runs",
+        "Define the temperature program (e.g. heat-cool-heat) and atmosphere in advance"
+      ],
+      "software_ids": [
+        "proteus",
+        "trios",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "NETZSCH Proteus software page",
+          "url": "https://analyzing-testing.netzsch.com/en/products/software/proteus"
+        },
+        {
+          "title": "TRIOS software overview (TA Instruments)",
+          "url": "https://www.tainstruments.com/trios-software/"
+        },
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        }
+      ],
+      "references": [
+        {
+          "title": "ISO 11357-1:2023, Plastics - Differential scanning calorimetry (DSC) - Part 1: General principles",
+          "url": "https://www.iso.org/standard/83904.html",
+          "type": "Standard"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "tga",
+          "note": "DSC reports thermal transitions (heat flow), whereas TGA reports mass-loss behaviour. A DSC event does not necessarily involve mass change, and a TGA step does not identify a transition."
+        },
+        {
+          "vs": "dma",
+          "note": "DSC and DMA can both report a glass transition, but the values are defined differently and are not identical."
+        }
+      ],
+      "image": {
+        "file": "techniques/dsc.png",
+        "alt": "Line plot of an idealized DSC curve with a step at the glass transition, an exothermic peak and a deeper endothermic melting peak.",
+        "caption": "Idealized DSC thermogram (exo up). Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "tga",
+      "name": "TGA",
+      "full_name": "Thermogravimetric Analysis",
+      "category": "Thermal Analysis",
+      "principle": "Sample mass is recorded while the temperature is changed under a defined atmosphere. Mass-loss steps reveal volatilization, decomposition or oxidation, and the remaining mass indicates non-volatile residue.",
+      "measures": [
+        "Mass loss versus temperature or time",
+        "Onset and extent of thermal decomposition",
+        "Moisture, volatile and additive content",
+        "Filler or ash residue"
+      ],
+      "applications": [
+        "Thermal stability and decomposition profiles",
+        "Composition of filled polymers and composites",
+        "Comparing inert versus oxidative degradation"
+      ],
+      "research_examples": [
+        "Comparing the decomposition onset of a neat polymer and its composite.",
+        "Estimating inorganic filler content from the residue."
+      ],
+      "advantages": [
+        "Quantitative mass information",
+        "Selectable atmosphere",
+        "Small samples; can be coupled to gas analysis"
+      ],
+      "limitations": [
+        "Reports mass only; it does not identify evolved species unless coupled to FTIR or MS",
+        "Heating rate, sample mass and atmosphere influence results",
+        "Overlapping steps can be difficult to separate",
+        "Not sensitive to transitions without mass change"
+      ],
+      "sample_prep": [
+        "Representative sample of controlled mass and form",
+        "Appropriate pan and gas flow",
+        "Consistent drying or conditioning before the run"
+      ],
+      "software_ids": [
+        "proteus",
+        "trios",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "NETZSCH Proteus software page",
+          "url": "https://analyzing-testing.netzsch.com/en/products/software/proteus"
+        },
+        {
+          "title": "TRIOS software overview (TA Instruments)",
+          "url": "https://www.tainstruments.com/trios-software/"
+        },
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        }
+      ],
+      "references": [
+        {
+          "title": "ISO 11358-1:2022, Plastics - Thermogravimetry (TG) of polymers - Part 1: General principles",
+          "url": "https://www.iso.org/standard/79999.html",
+          "type": "Standard"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "dsc",
+          "note": "TGA reports mass-loss behaviour; DSC reports thermal transitions. They answer different questions and are often used together (or combined in simultaneous thermal analysis)."
+        }
+      ],
+      "image": {
+        "file": "techniques/tga.png",
+        "alt": "Line plot of an idealized TGA curve showing a small early mass loss, a main decomposition step and a residue plateau.",
+        "caption": "Idealized TGA curve. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "dma",
+      "name": "DMA",
+      "full_name": "Dynamic Mechanical Analysis",
+      "category": "Thermal Analysis",
+      "principle": "An oscillating stress or strain is applied while temperature, frequency or time is varied. The in-phase (storage) and out-of-phase (loss) responses, and their ratio tan delta, describe the viscoelastic behaviour.",
+      "measures": [
+        "Storage modulus (E') and loss modulus (E'')",
+        "Tan delta",
+        "Glass transition and secondary relaxations (as defined by the chosen criterion)",
+        "Temperature or frequency dependence of stiffness and damping"
+      ],
+      "applications": [
+        "Viscoelastic behaviour of solid polymers",
+        "Tg determination and relaxations",
+        "Comparing stiffness and damping of composites and blends"
+      ],
+      "research_examples": [
+        "Comparing the storage modulus of a polymer reinforced with different filler loadings.",
+        "Reporting Tg from the tan delta peak and stating the criterion used."
+      ],
+      "advantages": [
+        "High sensitivity to relaxations, including weak ones",
+        "Provides stiffness and damping over temperature and frequency",
+        "Direct link to mechanical performance"
+      ],
+      "limitations": [
+        "Requires specimens with well-defined geometry",
+        "Tg depends on the criterion (onset of E' drop, E'' peak or tan delta peak) and on frequency",
+        "Clamping and geometry affect absolute moduli"
+      ],
+      "sample_prep": [
+        "Prepare uniform specimens with accurately measured dimensions",
+        "Choose a deformation mode suited to the stiffness (e.g. tension for films, bending for rigid bars)",
+        "Condition specimens consistently"
+      ],
+      "software_ids": [
+        "proteus",
+        "trios",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "NETZSCH Proteus software page",
+          "url": "https://analyzing-testing.netzsch.com/en/products/software/proteus"
+        },
+        {
+          "title": "TRIOS software overview (TA Instruments)",
+          "url": "https://www.tainstruments.com/trios-software/"
+        }
+      ],
+      "references": [
+        {
+          "title": "ISO 6721-1:2019, Plastics - Determination of dynamic mechanical properties - Part 1: General principles",
+          "url": "https://www.iso.org/standard/73142.html",
+          "type": "Standard"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "dsc",
+          "note": "DMA and DSC can both report a glass transition, but DMA values depend on frequency and on the chosen criterion, so they should not be treated as identical to DSC values."
+        },
+        {
+          "vs": "rheology",
+          "note": "DMA is typically used for solids in defined geometries; rheometry is typically used for melts, solutions and soft materials. Their scopes overlap."
+        }
+      ],
+      "image": {
+        "file": "techniques/dma.png",
+        "alt": "Line plot of an idealized DMA temperature sweep with a falling storage modulus curve and a tan delta peak at the glass transition.",
+        "caption": "Idealized DMA temperature sweep. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "tma",
+      "name": "TMA",
+      "full_name": "Thermomechanical Analysis",
+      "category": "Thermal Analysis",
+      "principle": "A probe rests on the sample under a small, controlled load while temperature changes; dimensional changes (expansion, contraction, softening or penetration) are recorded.",
+      "measures": [
+        "Coefficient of thermal expansion",
+        "Glass transition from a change in expansion slope",
+        "Softening or penetration temperatures",
+        "Shrinkage or relaxation"
+      ],
+      "applications": [
+        "Dimensional stability of films, fibres and composites",
+        "Tg of thin or highly filled samples",
+        "Expansion behaviour of coatings and thermosets"
+      ],
+      "research_examples": [
+        "Comparing expansion coefficients of a polymer below and above its Tg.",
+        "Detecting softening of a thermoset coating."
+      ],
+      "advantages": [
+        "Direct dimensional information",
+        "Useful for samples that are difficult to measure by DSC",
+        "Applicable to films, fibres and bulk samples with suitable fixtures"
+      ],
+      "limitations": [
+        "Probe, load and geometry influence the result",
+        "Anisotropic samples give direction-dependent values",
+        "Sample surfaces must be well defined and parallel"
+      ],
+      "sample_prep": [
+        "Flat, parallel specimens with measured dimensions",
+        "Choose probe type and load for the stiffness of the sample",
+        "Condition and orient specimens consistently"
+      ],
+      "software_ids": [
+        "proteus"
+      ],
+      "learning_resources": [
+        {
+          "title": "NETZSCH Proteus software page",
+          "url": "https://analyzing-testing.netzsch.com/en/products/software/proteus"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "dsc",
+          "note": "TMA follows dimension; DSC follows heat flow. A transition may be easier to see in one than the other."
+        }
+      ],
+      "image": {
+        "file": "techniques/tma.png",
+        "alt": "Line plot of an idealized TMA curve with two linear regions and a change in slope marking the glass-transition region.",
+        "caption": "Idealized TMA expansion curve. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "xrd",
+      "name": "XRD",
+      "full_name": "X-ray Diffraction",
+      "category": "Structural and Porosity Analysis",
+      "principle": "X-rays are diffracted by ordered (crystalline) regions at angles that satisfy Bragg's law. Crystalline regions give sharp reflections, while amorphous regions give broad halos.",
+      "measures": [
+        "Presence and type of crystalline phases and polymorphs",
+        "Crystal spacings and unit-cell information",
+        "Relative degree of crystallinity (method-dependent)",
+        "Crystallite size and orientation (with appropriate analysis)"
+      ],
+      "applications": [
+        "Crystallinity of semicrystalline polymers",
+        "Effect of processing, annealing or fillers on crystal structure",
+        "Identification of inorganic fillers"
+      ],
+      "research_examples": [
+        "Comparing diffraction patterns of a polymer before and after annealing.",
+        "Checking whether a nucleating agent changes the crystal form."
+      ],
+      "advantages": [
+        "Direct probe of long-range order",
+        "Non-destructive",
+        "Provides structural information not available from DSC alone"
+      ],
+      "limitations": [
+        "Separating crystalline peaks from the amorphous halo involves assumptions",
+        "Crystallinity from XRD and from DSC may differ because the methods are based on different principles",
+        "Preferred orientation and sample geometry affect intensities"
+      ],
+      "sample_prep": [
+        "Flat, uniform films or powders of suitable thickness",
+        "Avoid unintended orientation unless it is being studied",
+        "Mount consistently and report the geometry"
+      ],
+      "software_ids": [
+        "originpro",
+        "spectragryph"
+      ],
+      "learning_resources": [
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        },
+        {
+          "title": "Spectragryph: licence and citation information",
+          "url": "https://effemm2.de/spectragryph/license_copy.html"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "dsc",
+          "note": "XRD measures ordered structure directly; DSC infers crystallinity from enthalpy. Crystallinity values from the two techniques need not agree."
+        }
+      ],
+      "image": {
+        "file": "techniques/xrd.png",
+        "alt": "Line plot of an idealized X-ray diffractogram with sharp crystalline peaks superimposed on a broad amorphous halo.",
+        "caption": "Idealized diffractogram of a semicrystalline polymer. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "bet",
+      "name": "BET",
+      "full_name": "Brunauer-Emmett-Teller Surface Area Analysis (gas physisorption)",
+      "category": "Structural and Porosity Analysis",
+      "principle": "The amount of gas (commonly nitrogen at cryogenic temperature) adsorbed on a solid is measured as a function of relative pressure. BET theory, applied to a suitable region of the isotherm, gives the monolayer capacity and hence the specific surface area; the isotherm shape and further models give information on pores.",
+      "measures": [
+        "Specific surface area accessible to the probe gas (m2/g)",
+        "Isotherm type and presence of micro-, meso- or macropores",
+        "Pore volume and pore-size information (model-dependent)"
+      ],
+      "applications": [
+        "Porous polymers, membranes, foams and polymer-derived carbons",
+        "Polymer-supported materials and powders",
+        "Comparing materials before and after activation or treatment"
+      ],
+      "research_examples": [
+        "Comparing the accessible surface area of porous polymer networks prepared under different conditions.",
+        "Evaluating how a templating step changes mesopore volume."
+      ],
+      "advantages": [
+        "Standardized, quantitative measure of gas-accessible surface area",
+        "Isotherm provides information on pore types",
+        "Covers micro- to mesopores (with suitable analysis)"
+      ],
+      "limitations": [
+        "Samples are degassed first; polymers can be altered by heat or vacuum (collapse, swelling, loss of volatiles)",
+        "Measures the dry state; pores that are closed or not reachable by the gas are not detected",
+        "BET analysis requires an appropriate pressure range; pore-size models rely on assumptions",
+        "Very low surface areas may need other probe gases"
+      ],
+      "sample_prep": [
+        "Weigh the sample before and after degassing",
+        "Degas under vacuum or flow at a temperature that does not damage the polymer",
+        "Use enough sample to provide adequate total surface area for the instrument"
+      ],
+      "software_ids": [
+        "microactive",
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "MicroActive reporting software (Micromeritics)",
+          "url": "https://learn.micromeritics.com/?p=58737"
+        }
+      ],
+      "references": [
+        {
+          "title": "ISO 9277:2022, Determination of the specific surface area of solids by gas adsorption - BET method",
+          "url": "https://www.iso.org/standard/71014.html",
+          "type": "Standard"
+        },
+        {
+          "title": "Thommes et al. (2015), Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report), Pure Appl. Chem. 87, 1051-1069",
+          "url": "https://doi.org/10.1515/pac-2014-1117",
+          "type": "Peer-reviewed / IUPAC"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "sem",
+          "note": "BET gives specific surface area and gas-accessible porosity of the whole sample. Pore sizes or surface porosity estimated from SEM images are apparent, image-based values and are not equivalent."
+        },
+        {
+          "vs": "porosimetry",
+          "note": "Gas adsorption emphasizes surface area and micro/mesopores; mercury porosimetry reports intrusion-based pore-throat sizes over a wider size range, at the risk of compressing soft samples."
+        }
+      ],
+      "image": {
+        "file": "techniques/bet.png",
+        "alt": "Line plot of an idealized gas adsorption isotherm with an adsorption branch and a desorption branch forming a hysteresis loop at intermediate relative pressure.",
+        "caption": "Idealized physisorption isotherm with hysteresis. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "dls",
+      "name": "DLS",
+      "full_name": "Dynamic Light Scattering",
+      "category": "Structural and Porosity Analysis",
+      "principle": "Fluctuations in light scattered by particles or macromolecules moving by Brownian motion are analysed. The diffusion coefficient obtained is converted, via the Stokes-Einstein relation, into a hydrodynamic size.",
+      "measures": [
+        "Average hydrodynamic diameter",
+        "Polydispersity index and size distribution (intensity-weighted)",
+        "Aggregation tendency of dispersions"
+      ],
+      "applications": [
+        "Polymer nanoparticles, micelles and latexes in dispersion",
+        "Aggregation or swelling studies",
+        "Hydrodynamic size of polymer coils in dilute solution"
+      ],
+      "research_examples": [
+        "Tracking the size of polymer nanoparticles during storage.",
+        "Comparing micelle size of block copolymers in different solvents."
+      ],
+      "advantages": [
+        "Fast, non-destructive and requires small volumes",
+        "Measures particles in their dispersed state",
+        "Sensitive to small amounts of aggregates"
+      ],
+      "limitations": [
+        "Gives hydrodynamic size, which differs from the dry size seen in electron microscopy",
+        "Intensity weighting means large particles dominate the signal",
+        "Assumes sphere-equivalent behaviour and needs dilute, dust-free samples",
+        "Not suitable for dry powders"
+      ],
+      "sample_prep": [
+        "Filter solvents and prepare dust-free, suitably dilute dispersions",
+        "Allow thermal equilibration and record temperature",
+        "Use correct solvent viscosity and refractive index"
+      ],
+      "software_ids": [],
+      "learning_resources": [],
+      "references": [
+        {
+          "title": "ISO 22412:2025, Particle size analysis - Dynamic light scattering (DLS)",
+          "url": "https://www.iso.org/standard/85505.html",
+          "type": "Standard"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "tem",
+          "note": "DLS reports hydrodynamic size in dispersion (intensity weighted); TEM shows the dry size and shape of individual particles. The two values are not expected to be identical."
+        }
+      ],
+      "image": {
+        "file": "techniques/dls.png",
+        "alt": "Two panels: autocorrelation decay curves for smaller and larger particles, and an intensity-weighted size distribution peak.",
+        "caption": "Idealized DLS correlation curves and size distribution. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "porosimetry",
+      "name": "Porosimetry",
+      "full_name": "Porosimetry (mercury intrusion and related methods)",
+      "category": "Structural and Porosity Analysis",
+      "principle": "In mercury intrusion porosimetry a non-wetting liquid is forced into pores by increasing pressure; the intruded volume versus pressure is converted to pore size using a model (the Washburn equation, which assumes cylindrical pores). Other porosimetry methods exist, but this entry focuses on mercury intrusion.",
+      "measures": [
+        "Pore-size distribution (instrument- and sample-dependent range)",
+        "Total intruded pore volume and porosity",
+        "Bulk and apparent (skeletal) density"
+      ],
+      "applications": [
+        "Macroporous polymers, foams, scaffolds and membranes",
+        "Packing and pore-throat characterization of powders",
+        "Comparison of materials made with different porogens"
+      ],
+      "research_examples": [
+        "Comparing macropore size distributions of polymer scaffolds made with different porogen sizes."
+      ],
+      "advantages": [
+        "Covers a very wide pore-size range in one measurement",
+        "Provides volume-based pore information and densities",
+        "Complements gas adsorption"
+      ],
+      "limitations": [
+        "High pressures can compress or collapse soft polymer structures",
+        "Reports pore-throat sizes under a cylindrical-pore assumption; hysteresis and entrapment complicate interpretation",
+        "Mercury is hazardous and requires careful handling and disposal"
+      ],
+      "sample_prep": [
+        "Dry sample cut to fit the penetrometer",
+        "Degas before filling",
+        "Check that the pressure range will not destroy the structure"
+      ],
+      "software_ids": [],
+      "learning_resources": [],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "bet",
+          "note": "Mercury porosimetry gives intrusion-based pore-throat sizes over a broad range; gas adsorption gives surface area and micro/mesopore information. Their values are not interchangeable."
+        }
+      ],
+      "image": {
+        "file": "techniques/porosimetry.png",
+        "alt": "Line plot of an idealized mercury intrusion curve with intrusion and incomplete extrusion curves showing hysteresis.",
+        "caption": "Idealized mercury intrusion-extrusion curve. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "gpc",
+      "name": "GPC/SEC",
+      "full_name": "Gel Permeation / Size Exclusion Chromatography",
+      "category": "Molecular Weight and Polymer Properties",
+      "principle": "A polymer solution is passed through a column packed with porous particles. Larger coils are excluded from more pores and elute earlier than smaller ones, so retention volume correlates with hydrodynamic size. Molecular weight is obtained from calibration or from molecular-weight-sensitive detectors.",
+      "measures": [
+        "Number- and weight-average molecular weights (Mn, Mw)",
+        "Dispersity (Mw/Mn) and the molecular-weight distribution",
+        "Changes in molecular weight after degradation or reaction"
+      ],
+      "applications": [
+        "Synthesis control and batch comparison",
+        "Degradation and chain-scission studies",
+        "Quality control of polymer grades"
+      ],
+      "research_examples": [
+        "Following chain growth during a controlled polymerization.",
+        "Detecting molecular-weight decrease after thermal or hydrolytic ageing."
+      ],
+      "advantages": [
+        "Gives the full molecular-weight distribution, not just an average",
+        "Needs small amounts of sample",
+        "Widely used and standardized"
+      ],
+      "limitations": [
+        "The polymer must dissolve in the eluent",
+        "Molecular weights are relative unless absolute detectors (e.g. light scattering) are used; they depend on the calibration standards",
+        "Branching, aggregation or interaction with the column can distort results",
+        "Provides no direct information on chemical structure"
+      ],
+      "sample_prep": [
+        "Dissolve completely in the eluent at an appropriate concentration",
+        "Filter the solution before injection",
+        "Choose suitable columns, temperature and calibration standards"
+      ],
+      "software_ids": [],
+      "learning_resources": [],
+      "references": [
+        {
+          "title": "ISO 16014-1:2019, Plastics - Determination of average molecular weight and molecular weight distribution of polymers using size-exclusion chromatography - Part 1: General principles",
+          "url": "https://www.iso.org/standard/74995.html",
+          "type": "Standard"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "nmr",
+          "note": "GPC/SEC reports the molecular-weight distribution; it does not identify the chemical structure. NMR identifies structure and composition but gives limited distribution information."
+        }
+      ],
+      "image": {
+        "file": "techniques/gpc.png",
+        "alt": "Line plot of an idealized chromatogram peak with a note that larger molecules elute first and smaller molecules later.",
+        "caption": "Idealized SEC/GPC chromatogram. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "rheology",
+      "name": "Rheology",
+      "full_name": "Rheology (rotational and oscillatory rheometry)",
+      "category": "Molecular Weight and Polymer Properties",
+      "principle": "A rheometer applies controlled shear deformation or stress to a sample and measures the response. Steady shear gives viscosity versus shear rate, and small oscillations give the storage and loss moduli versus frequency, temperature or time.",
+      "measures": [
+        "Shear viscosity and its dependence on shear rate and temperature",
+        "Storage and loss moduli (G', G'') and complex viscosity",
+        "Gelation, curing and structural changes",
+        "Indirect sensitivity to molecular weight and branching"
+      ],
+      "applications": [
+        "Processing behaviour of polymer melts and solutions",
+        "Gel point and cure monitoring",
+        "Structure-property studies of blends and composites"
+      ],
+      "research_examples": [
+        "Comparing the viscosity curves of two polymer grades for extrusion.",
+        "Following the crossover of G' and G'' during gelation."
+      ],
+      "advantages": [
+        "Direct link to processing and flow behaviour",
+        "Very sensitive to microstructure",
+        "Covers liquids, melts and soft solids"
+      ],
+      "limitations": [
+        "Results depend on loading, thermal history and sample degradation during testing",
+        "Wall slip and edge effects can occur",
+        "Interpreting structure from rheology often needs models"
+      ],
+      "sample_prep": [
+        "Prepare void-free, uniform samples (e.g. compression-moulded discs for melts)",
+        "Dry hygroscopic samples before melt testing",
+        "Select a geometry, gap and temperature suited to the material, within the linear viscoelastic region for oscillatory tests"
+      ],
+      "software_ids": [
+        "trios"
+      ],
+      "learning_resources": [
+        {
+          "title": "TRIOS software overview (TA Instruments)",
+          "url": "https://www.tainstruments.com/trios-software/"
+        }
+      ],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "dma",
+          "note": "Rheometry typically characterizes melts, solutions and soft materials; DMA typically characterizes solids in defined geometries. The scopes overlap but the techniques are not interchangeable."
+        }
+      ],
+      "image": {
+        "file": "techniques/rheology.png",
+        "alt": "Log-log plot of idealized storage and loss modulus versus frequency for a viscoelastic liquid with a crossover point.",
+        "caption": "Idealized frequency sweep (single-relaxation-time model). Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "tensile",
+      "name": "Tensile Testing",
+      "full_name": "Uniaxial Tensile Testing",
+      "category": "Molecular Weight and Polymer Properties",
+      "principle": "A specimen is stretched at a controlled rate while force and elongation are recorded; converting to stress and strain gives the stress-strain curve from which mechanical properties are derived.",
+      "measures": [
+        "Young's (tensile) modulus",
+        "Yield stress and tensile strength",
+        "Elongation at break",
+        "Toughness (area under the curve)"
+      ],
+      "applications": [
+        "Mechanical performance of plastics, films, fibres and composites",
+        "Effect of formulation, processing or ageing on strength and ductility",
+        "Material selection and quality control"
+      ],
+      "research_examples": [
+        "Comparing the modulus and elongation at break of a polymer with different filler contents.",
+        "Evaluating mechanical retention after ageing."
+      ],
+      "advantages": [
+        "Direct, intuitive measures of strength and ductility",
+        "Standardized specimens and methods",
+        "Widely available"
+      ],
+      "limitations": [
+        "Results depend on specimen geometry, strain rate, temperature and conditioning",
+        "Surface flaws and processing orientation influence outcomes",
+        "Probes large-strain behaviour, not small-strain viscoelasticity versus frequency"
+      ],
+      "sample_prep": [
+        "Prepare standard specimens (e.g. dumbbell shape) free of defects",
+        "Measure dimensions accurately",
+        "Condition specimens consistently before testing"
+      ],
+      "software_ids": [
+        "originpro"
+      ],
+      "learning_resources": [
+        {
+          "title": "OriginPro user guide",
+          "url": "https://docs.originlab.com/user-guide/originpro/"
+        }
+      ],
+      "references": [
+        {
+          "title": "ISO 527-1:2019, Plastics - Determination of tensile properties - Part 1: General principles",
+          "url": "https://www.iso.org/standard/75824.html",
+          "type": "Standard"
+        }
+      ],
+      "distinctions": [
+        {
+          "vs": "dma",
+          "note": "Tensile testing characterizes large-strain behaviour to failure; DMA characterizes small-strain viscoelastic response over temperature or frequency."
+        }
+      ],
+      "image": {
+        "file": "techniques/tensile.png",
+        "alt": "Line plot of an idealized stress-strain curve showing the initial slope, a yield point and the break point.",
+        "caption": "Idealized stress-strain curve of a ductile polymer. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    },
+    {
+      "id": "contact_angle",
+      "name": "Contact Angle",
+      "full_name": "Contact Angle Measurement (sessile drop)",
+      "category": "Molecular Weight and Polymer Properties",
+      "principle": "A liquid droplet is placed on a surface and the angle between the solid surface and the tangent to the drop at the contact line is measured. The angle reflects the balance of interfacial energies (Young's equation, for ideal surfaces).",
+      "measures": [
+        "Wettability, commonly by the water contact angle",
+        "Advancing and receding angles and contact-angle hysteresis",
+        "Estimates of surface free energy using several test liquids and an assumed model"
+      ],
+      "applications": [
+        "Surface treatments such as plasma, coatings and grafting",
+        "Hydrophilic or hydrophobic character of films and membranes",
+        "Adhesion and printability screening"
+      ],
+      "research_examples": [
+        "Comparing the water contact angle of a polymer film before and after plasma treatment."
+      ],
+      "advantages": [
+        "Simple, quick and inexpensive",
+        "Very surface sensitive",
+        "Needs little sample"
+      ],
+      "limitations": [
+        "Strongly affected by roughness, heterogeneity, contamination and drop volume",
+        "Drop shape can change with evaporation, absorption or swelling",
+        "Surface-energy values depend on the model used and are approximate"
+      ],
+      "sample_prep": [
+        "Clean, flat and dry surface; handle without touching the test area",
+        "Use a controlled drop volume and liquid",
+        "Report the time after deposition and the number of drops measured"
+      ],
+      "software_ids": [],
+      "learning_resources": [],
+      "references": [],
+      "distinctions": [
+        {
+          "vs": "xps",
+          "note": "Contact angle shows how the surface wets; XPS can help explain why by revealing surface chemistry."
+        }
+      ],
+      "image": {
+        "file": "techniques/contact_angle.png",
+        "alt": "Two sketches of a liquid drop on a surface, one with a smaller and one with a larger contact angle marked theta.",
+        "caption": "Sessile-drop profiles for a more and a less wettable surface. Schematic, not measured data.",
+        "credit": "Original schematic generated for PCA (tools/generate_figures.py)",
+        "license": "Original work created for this project; not experimental data",
+        "kind": "schematic"
+      }
+    }
+  ]
+}
